@@ -1,0 +1,5938 @@
+{
+  "activateSkinCapeForUserVersion": false,
+  "skipHashsumValidation": false,
+  "additionalFiles": [
+    {
+      "sha1": "db5c59932751d66c2f57c1c2de41b48712620975",
+      "size": 12372293,
+      "path": "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-extra.jar"
+    },
+    {
+      "sha1": "a4827225b3c07662ca68b03ea20d11433a0c0488",
+      "size": 18725656,
+      "path": "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar"
+    },
+    {
+      "sha1": "2244b6f072256667bcd9a73df124d6c58de77992",
+      "size": 9598610,
+      "path": "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-mappings.txt",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-mappings.txt"
+    },
+    {
+      "sha1": "b4fb33003ee0975bc4511ff09d5d4a268b33fc2b",
+      "size": 14464635,
+      "path": "libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-slim.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-slim.jar"
+    },
+    {
+      "sha1": "78f59f89defcd032ed788b151ca6a0d40ace796a",
+      "size": 31807,
+      "path": "libraries/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar"
+    },
+    {
+      "sha1": "5b2d33285ab5d1554e9798ad98c40d6ea3868bd5",
+      "size": 30340,
+      "path": "libraries/net/neoforged/bus/8.0.5/bus-8.0.5.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/bus/8.0.5/bus-8.0.5.jar"
+    },
+    {
+      "sha1": "f8da03683dc81694556dc3e177c5e3bb77ae6fcb",
+      "size": 15648,
+      "path": "libraries/net/neoforged/JarJarMetadata/0.4.1/JarJarMetadata-0.4.1.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/JarJarMetadata/0.4.1/JarJarMetadata-0.4.1.jar"
+    },
+    {
+      "sha1": "e5a3115eb9e299117472675946be8a72e4990ad6",
+      "size": 9379,
+      "path": "libraries/net/neoforged/installertools/cli-utils/2.1.2/cli-utils-2.1.2.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/installertools/cli-utils/2.1.2/cli-utils-2.1.2.jar"
+    },
+    {
+      "sha1": "759b63ef393ed80418ec1ea4d233cd6152d02637",
+      "size": 624217,
+      "path": "libraries/net/neoforged/installertools/binarypatcher/2.1.2/binarypatcher-2.1.2-fatjar.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/installertools/binarypatcher/2.1.2/binarypatcher-2.1.2-fatjar.jar"
+    },
+    {
+      "sha1": "72524c0362f812d8aa4cdb4c03e9b45e2b71ae3b",
+      "size": 83543,
+      "path": "libraries/net/neoforged/installertools/installertools/2.1.2/installertools-2.1.2.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/installertools/installertools/2.1.2/installertools-2.1.2.jar"
+    },
+    {
+      "sha1": "8a7916be0a0e589897beab7c839072631067e48e",
+      "size": 7790,
+      "path": "libraries/net/neoforged/installertools/jarsplitter/2.1.2/jarsplitter-2.1.2.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/installertools/jarsplitter/2.1.2/jarsplitter-2.1.2.jar"
+    },
+    {
+      "sha1": "4a0968c2ec6234d58e0a9ed97acafc08cc8f33b5",
+      "size": 505696,
+      "path": "libraries/net/neoforged/fancymodloader/loader/4.0.45/loader-4.0.45.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/fancymodloader/loader/4.0.45/loader-4.0.45.jar"
+    },
+    {
+      "sha1": "dc7a8b1370054dd0e2d70c1db4ddf4092793c115",
+      "size": 261719,
+      "path": "libraries/net/neoforged/fancymodloader/earlydisplay/4.0.45/earlydisplay-4.0.45.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/fancymodloader/earlydisplay/4.0.45/earlydisplay-4.0.45.jar"
+    },
+    {
+      "sha1": "fb3cc7a58af22ad2880adb98af6d518128c47dae",
+      "size": 17168,
+      "path": "libraries/net/neoforged/JarJarSelector/0.4.1/JarJarSelector-0.4.1.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/JarJarSelector/0.4.1/JarJarSelector-0.4.1.jar"
+    },
+    {
+      "sha1": "09147e6f638b4272b3bd5fc8f92ad37802512c6c",
+      "size": 22659,
+      "path": "libraries/net/neoforged/coremods/7.0.3/coremods-7.0.3.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/coremods/7.0.3/coremods-7.0.3.jar"
+    },
+    {
+      "sha1": "b9fe6cdab494983217cbc14cc6f92c8e6c616526",
+      "size": 71421,
+      "path": "libraries/net/neoforged/srgutils/1.0.0/srgutils-1.0.0.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/srgutils/1.0.0/srgutils-1.0.0.jar"
+    },
+    {
+      "sha1": "52fe1949be64e3303aabaaa21e315f551db9c9f4",
+      "size": 2550,
+      "path": "libraries/net/neoforged/mergetool/2.0.0/mergetool-2.0.0-api.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/mergetool/2.0.0/mergetool-2.0.0-api.jar"
+    },
+    {
+      "sha1": "811e2bd86fa2cda2812e5e8e51d718ea8bd6d3f4",
+      "size": 1683830,
+      "path": "libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430.zip",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430.zip"
+    },
+    {
+      "sha1": "8184d8b290627ae54ab0eb980801bfe011f70175",
+      "size": 5636727,
+      "path": "libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings-merged.txt",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings-merged.txt"
+    },
+    {
+      "sha1": "c9fe69b8e39fc9ae8a56e6666204505866006cce",
+      "size": 5601343,
+      "path": "libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings.txt",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings.txt"
+    },
+    {
+      "sha1": "d9890c71b4366f886c2b1006782043a6a6816eb6",
+      "size": 746919,
+      "path": "libraries/net/neoforged/AutoRenamingTool/2.0.3/AutoRenamingTool-2.0.3-all.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/AutoRenamingTool/2.0.3/AutoRenamingTool-2.0.3-all.jar"
+    },
+    {
+      "sha1": "f3e3e761291caa64274042cddc3ca65457a1a214",
+      "size": 3565563,
+      "path": "libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-universal.jar"
+    },
+    {
+      "sha1": "7adba46f30253a947473434bc5aa8aa54fc00377",
+      "size": 5698522,
+      "path": "libraries/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-client.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-client.jar"
+    },
+    {
+      "sha1": "fd83b5725f76eae9115e9355fa1c456a6a441400",
+      "size": 67234,
+      "path": "libraries/net/neoforged/accesstransformers/10.0.1/accesstransformers-10.0.1.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/accesstransformers/10.0.1/accesstransformers-10.0.1.jar"
+    },
+    {
+      "sha1": "5aba50202aceead086bc09fbc2751c9f05cb4890",
+      "size": 2347,
+      "path": "libraries/net/neoforged/accesstransformers/at-modlauncher/10.0.1/at-modlauncher-10.0.1.jar",
+      "url": "http://res.tlauncher.org/unb/libraries/cache/net/neoforged/accesstransformers/at-modlauncher/10.0.1/at-modlauncher-10.0.1.jar"
+    }
+  ],
+  "tlauncherVersion": 0,
+  "modpack": {
+    "modpackMemory": false,
+    "memory": 0,
+    "id": -621051534205,
+    "name": "Atmolamp",
+    "favorite": false,
+    "version": {
+      "mods": [
+        {
+          "stateGameElement": "active",
+          "id": 936015,
+          "name": "Lithostitched",
+          "author": "Apollo Apollo SmellyModder",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/lithostitched",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 22,
+              "name": "mc_miscellaneous",
+              "shortName": "mixed",
+              "nesting": 0
+            },
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 821372,
+          "pictures": [],
+          "lanName": "lithostitched",
+          "version": {
+            "id": 9170709,
+            "name": "lithostitched-1.8.1-neoforge-21.1",
+            "updateDate": 1791966230000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "88cdded5b617e19b4d2676948b5550699de23578",
+              "size": 1023751,
+              "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+              "url": "/mods/936015/9170709/lithostitched-1.8.1-neoforge-21.1.jar"
+            },
+            "installed": 18346,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1791406800000,
+          "update": 1791406800000,
+          "downloadALL": 963330,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 513688,
+          "name": "Terralith",
+          "author": "starmute",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/terralith",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 14,
+              "name": "world_biomes",
+              "shortName": "biomes",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 821204,
+          "pictures": [],
+          "lanName": "terralith",
+          "version": {
+            "id": 8222737,
+            "name": "_1.21.x_v2.6.2",
+            "updateDate": 1781026976000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224",
+              "size": 2814865,
+              "path": "mods/Terralith_1.21.x_v2.6.2.jar",
+              "url": "/mods/513688/8222737/Terralith_1.21.x_v2.6.2.jar"
+            },
+            "installed": 44242,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 6423,
+              "name": "Lithostitched",
+              "gameEntityId": 936015,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1783458000000,
+          "update": 1783458000000,
+          "downloadALL": 2968389,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1003666,
+          "name": "Luki's Grand Capitals",
+          "author": "lukidon",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/lukis-grand-capitals",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 898696,
+          "pictures": [
+            803093,
+            803092,
+            803095,
+            803091,
+            803088,
+            803094,
+            803089,
+            803090
+          ],
+          "lanName": "lukis-grand-capitals",
+          "version": {
+            "id": 7456302,
+            "name": "lukis-grand-capitals-1.1.3",
+            "updateDate": 1768345756000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              },
+              {
+                "id": 51,
+                "name": "1.20.6"
+              },
+              {
+                "id": 50,
+                "name": "1.20.5"
+              },
+              {
+                "id": 49,
+                "name": "1.20.4"
+              },
+              {
+                "id": 48,
+                "name": "1.20.3"
+              },
+              {
+                "id": 47,
+                "name": "1.20.2"
+              },
+              {
+                "id": 46,
+                "name": "1.20.1"
+              },
+              {
+                "id": 45,
+                "name": "1.20"
+              },
+              {
+                "id": 44,
+                "name": "1.19.4"
+              },
+              {
+                "id": 43,
+                "name": "1.19.3"
+              },
+              {
+                "id": 38,
+                "name": "1.19.2"
+              },
+              {
+                "id": 37,
+                "name": "1.19.1"
+              },
+              {
+                "id": 36,
+                "name": "1.19"
+              }
+            ],
+            "metadata": {
+              "sha1": "a07986ac59268f1343737b81acd24ad34e5371ca",
+              "size": 9037598,
+              "path": "mods/lukis-grand-capitals-1.1.3.jar",
+              "url": "/mods/1003666/7456302/lukis-grand-capitals-1.1.3.jar"
+            },
+            "installed": 55696,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              },
+              {
+                "id": 2,
+                "name": "fabric"
+              },
+              {
+                "id": 1,
+                "name": "forge"
+              },
+              {
+                "id": 4,
+                "name": "quilt"
+              }
+            ]
+          },
+          "popularity": 3,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 66,
+            "name": "1.21.11"
+          },
+          "updated": 1768251600000,
+          "update": 1768251600000,
+          "downloadALL": 165756,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 328085,
+          "name": "Create",
+          "author": "simibubi",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/create",
+          "favorite": false,
+          "categories": [],
+          "picture": 894587,
+          "pictures": [],
+          "lanName": "create",
+          "version": {
+            "id": 7963363,
+            "name": "create-1.21.1-6.0.10",
+            "updateDate": 1776810000000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+              "size": 19123767,
+              "path": "mods/create-1.21.1-6.0.10.jar",
+              "url": "/mods/328085/7963363/create-1.21.1-6.0.10.jar"
+            },
+            "installed": 500194,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 3216,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1776718800000,
+          "update": 1776718800000,
+          "downloadALL": 11049018,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 856996,
+          "name": "Cristel Lib",
+          "author": "Cristelknight Cristelknight",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/cristel-lib",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 787825,
+          "pictures": [],
+          "lanName": "cristel-lib",
+          "version": {
+            "id": 8241767,
+            "name": "cristellib-neoforge-1.21.1-3.1.7",
+            "updateDate": 1781353660000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "d250804b7ecea365bc736ec36ec6fc3f933917f1",
+              "size": 583525,
+              "path": "mods/cristellib-neoforge-1.21.1-3.1.7.jar",
+              "url": "/mods/856996/8241767/cristellib-neoforge-1.21.1-3.1.7.jar"
+            },
+            "installed": 16297,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 332,
+              "name": "Cloth Config API (FabricForgeNeoForge)",
+              "gameEntityId": 348521,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 2,
+              "name": "Fabric API",
+              "gameEntityId": 306612,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1789765200000,
+          "update": 1789765200000,
+          "downloadALL": 1393443,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 348521,
+          "name": "Cloth Config API (FabricForgeNeoForge)",
+          "author": "shedaniel",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/cloth-config",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            }
+          ],
+          "picture": 821133,
+          "pictures": [],
+          "lanName": "cloth-config-forge",
+          "version": {
+            "id": 5729127,
+            "name": "cloth-config-15.0.140-neoforge",
+            "updateDate": 1726507081000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
+              "size": 1163890,
+              "path": "mods/cloth-config-15.0.140-neoforge.jar",
+              "url": "/mods/348521/5729127/cloth-config-15.0.140-neoforge.jar"
+            },
+            "installed": 387281,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 155,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1781730000000,
+          "update": 1781730000000,
+          "downloadALL": 16666110,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 626761,
+          "name": "Towns and Towers",
+          "author": "biban_auriu",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/towns-and-towers",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 808924,
+          "pictures": [
+            376013,
+            376016,
+            376023,
+            376020,
+            376015,
+            376021,
+            376017,
+            376019,
+            376022,
+            376018,
+            376014,
+            376024
+          ],
+          "lanName": "towns-and-towers",
+          "version": {
+            "id": 8657120,
+            "name": "t_and_t-fabric-neoforge-1.13.11",
+            "updateDate": 1786825480000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "8f00e36a11568c0b66bbdf5c0e9ee492e511b303",
+              "size": 3553006,
+              "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",
+              "url": "/mods/626761/8657120/t_and_t-fabric-neoforge-1.13.11.jar"
+            },
+            "installed": 12148,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              },
+              {
+                "id": 2,
+                "name": "fabric"
+              },
+              {
+                "id": 4,
+                "name": "quilt"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 5491,
+              "name": "Cristel Lib",
+              "gameEntityId": 856996,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1789506000000,
+          "update": 1789506000000,
+          "downloadALL": 1904212,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 398521,
+          "name": "Farmer's Delight",
+          "author": "vectorwing",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            },
+            {
+              "id": 24,
+              "name": "mc_food",
+              "shortName": "food",
+              "nesting": 0
+            },
+            {
+              "id": 10,
+              "name": "technology_farming",
+              "shortName": "farming",
+              "nesting": 0
+            }
+          ],
+          "picture": 821137,
+          "pictures": [
+            315668,
+            315671,
+            315672,
+            315667,
+            315669,
+            315670
+          ],
+          "lanName": "farmers-delight",
+          "version": {
+            "id": 8765184,
+            "name": "FarmersDelight-1.21.1-1.3.4",
+            "updateDate": 1788045450000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
+              "size": 3160490,
+              "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+              "url": "/mods/398521/8765184/FarmersDelight-1.21.1-1.3.4.jar"
+            },
+            "installed": 54243,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 1492,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1787950800000,
+          "update": 1787950800000,
+          "downloadALL": 6907749,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 394468,
+          "name": "Sodium",
+          "author": "jellysquid_",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/sodium",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 22,
+              "name": "mc_miscellaneous",
+              "shortName": "mixed",
+              "nesting": 0
+            }
+          ],
+          "picture": 809954,
+          "pictures": [],
+          "lanName": "sodium",
+          "version": {
+            "id": 10124939,
+            "name": "Sodium 0.8.14 for NeoForge 1.21.1",
+            "updateDate": 1796689620000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "5d6abdfe878164349caf0d5686c5e26da61fd22a",
+              "size": 1298422,
+              "path": "mods/sodium-neoforge-0.8.14-mc1.21.1.jar",
+              "url": "/mods/394468/10124939/sodium-neoforge-0.8.14-mc1.21.1.jar"
+            },
+            "installed": 12,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 889,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1795381200000,
+          "update": 1795381200000,
+          "downloadALL": 71378512,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 263420,
+          "name": "Xaero's Minimap",
+          "author": "xaero96",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 21,
+              "name": "technology_player_transport",
+              "shortName": "transport",
+              "nesting": 0
+            },
+            {
+              "id": 6,
+              "name": "map_information",
+              "shortName": "maps",
+              "nesting": 0
+            }
+          ],
+          "picture": 808845,
+          "pictures": [],
+          "lanName": "xaeros-minimap",
+          "version": {
+            "id": 9067173,
+            "name": "xaerominimap-neoforge-1.21.1-26.6.0",
+            "updateDate": 1791183288000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "551e8e2aa3498b506cc949a74606cdc0380e5e00",
+              "size": 2186351,
+              "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+              "url": "/mods/263420/9067173/xaerominimap-neoforge-1.21.1-26.6.0.jar"
+            },
+            "installed": 60687,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 33245,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 5058,
+              "name": "Open Parties and Claims",
+              "gameEntityId": 636608,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 2,
+              "name": "Fabric API",
+              "gameEntityId": 306612,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 5395,
+              "name": "Xaero's World Map",
+              "gameEntityId": 317780,
+              "dependencyType": "optional",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1788987600000,
+          "update": 1788987600000,
+          "downloadALL": 35583296,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 349559,
+          "name": "FallingTree",
+          "author": "raksrinana",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/falling-tree",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 22,
+              "name": "mc_miscellaneous",
+              "shortName": "mixed",
+              "nesting": 0
+            },
+            {
+              "id": 23,
+              "name": "world_ores_resources",
+              "shortName": "ores",
+              "nesting": 0
+            },
+            {
+              "id": 10,
+              "name": "technology_farming",
+              "shortName": "farming",
+              "nesting": 0
+            }
+          ],
+          "picture": 787411,
+          "pictures": [],
+          "lanName": "falling-tree",
+          "version": {
+            "id": 6835168,
+            "name": "1.21.1-1.21.1.11",
+            "updateDate": 1754034298000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "626e7ec3a979dcc15d8e65c53207572c41c1b255",
+              "size": 496356,
+              "path": "mods/FallingTree-1.21.1-1.21.1.11.jar",
+              "url": "/mods/349559/6835168/FallingTree-1.21.1-1.21.1.11.jar"
+            },
+            "installed": 1037063,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              },
+              {
+                "id": 2,
+                "name": "fabric"
+              },
+              {
+                "id": 1,
+                "name": "forge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 20469,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 1009,
+              "name": "Cloth Config API (FabricForgeNeoForge)",
+              "gameEntityId": 348521,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 204,
+              "name": "Mod Menu",
+              "gameEntityId": 308702,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 1295,
+              "name": "Fabric API",
+              "gameEntityId": 306612,
+              "dependencyType": "optional",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1789765200000,
+          "update": 1789765200000,
+          "downloadALL": 38425324,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 522992,
+          "name": "BlockUI",
+          "author": "h3lay",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/blockui",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            }
+          ],
+          "picture": 787874,
+          "pictures": [],
+          "lanName": "blockui",
+          "version": {
+            "id": 9137005,
+            "name": "blockui-1.0.212-1.21.1-snapshot",
+            "updateDate": 1791750000000,
+            "type": "beta",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "985b739fb0e01ad0bc559c5cd41be45de5cfe2bf",
+              "size": 468141,
+              "path": "mods/blockui-1.0.212-1.21.1-snapshot.jar",
+              "url": "/mods/522992/9137005/blockui-1.0.212-1.21.1-snapshot.jar"
+            },
+            "installed": 6858,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1774040400000,
+          "update": 1774040400000,
+          "downloadALL": 936451,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 303278,
+          "name": "Multi-Piston",
+          "author": "H3lay kreezxil SmithsModding",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/multi-piston",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 25,
+              "name": "redstone",
+              "shortName": "redstone",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 21,
+              "name": "technology_player_transport",
+              "shortName": "transport",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            }
+          ],
+          "picture": 821379,
+          "pictures": [],
+          "lanName": "multi-piston",
+          "version": {
+            "id": 7097877,
+            "name": "multipiston-1.2.58-1.21.1",
+            "updateDate": 1760256574000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "2b63be739da24247328e4052ec91c928230d0390",
+              "size": 34139,
+              "path": "mods/multipiston-1.2.58-1.21.1.jar",
+              "url": "/mods/303278/7097877/multipiston-1.2.58-1.21.1.jar"
+            },
+            "installed": 39415,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 1,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 589,
+              "name": "BlockUI",
+              "gameEntityId": 522992,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 590,
+              "name": "Structurize",
+              "gameEntityId": 298744,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1760216400000,
+          "update": 1760216400000,
+          "downloadALL": 866342,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 298744,
+          "name": "Structurize",
+          "author": "H3lay SmithsModding cf7f4c04278a4c5ab8d85c6b0b6e65d2",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/structurize",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 15,
+              "name": "server_utility",
+              "shortName": "plugins",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            }
+          ],
+          "picture": 787867,
+          "pictures": [],
+          "lanName": "structurize",
+          "version": {
+            "id": 9680037,
+            "name": "structurize-1.0.840-1.21.1",
+            "updateDate": 1794988171000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "27988e38773d1ba4945f2e2a29985e23d53efb26",
+              "size": 1064831,
+              "path": "mods/structurize-1.0.840-1.21.1.jar",
+              "url": "/mods/298744/9680037/structurize-1.0.840-1.21.1.jar"
+            },
+            "installed": 1973,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 669,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 591,
+              "name": "Domum Ornamentum",
+              "gameEntityId": 527361,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 589,
+              "name": "BlockUI",
+              "gameEntityId": 522992,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1786222800000,
+          "update": 1786222800000,
+          "downloadALL": 2975464,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 900364,
+          "name": "TownTalk",
+          "author": "Raycoms Raycoms",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/towntalk",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 26,
+              "name": "mc_addons",
+              "shortName": "addons",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            }
+          ],
+          "picture": 800273,
+          "pictures": [],
+          "lanName": "towntalk",
+          "version": {
+            "id": 5653504,
+            "name": "towntalk-1.2.0",
+            "updateDate": 1724347646000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "6866d898938bdde1a17fadee16983c0c6071eac6",
+              "size": 52301863,
+              "path": "mods/towntalk-1.2.0.jar",
+              "url": "/mods/900364/5653504/towntalk-1.2.0.jar"
+            },
+            "installed": 52396,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 4,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1724274000000,
+          "update": 1724274000000,
+          "downloadALL": 380368,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 245506,
+          "name": "MineColonies",
+          "author": "Kostronor D3miurge flaminyogurt Minecolonies H3lay SmithsModding",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/minecolonies",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 83,
+              "name": "storage",
+              "shortName": "storage",
+              "nesting": 0
+            },
+            {
+              "id": 4,
+              "name": "armor_weapons_tools",
+              "shortName": "military",
+              "nesting": 0
+            }
+          ],
+          "picture": 787451,
+          "pictures": [
+            397831,
+            18622,
+            397829,
+            18631,
+            397832,
+            18662,
+            397822,
+            397821,
+            18645,
+            397833,
+            397820,
+            18684,
+            18618,
+            397830,
+            397828,
+            397826,
+            18695,
+            397823,
+            18729,
+            397825,
+            397827,
+            397824
+          ],
+          "lanName": "minecoloniesminecolonies394",
+          "version": {
+            "id": 9999542,
+            "name": "minecolonies-1.1.1429-1.21.1-snapshot",
+            "updateDate": 1796298124000,
+            "type": "beta",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "66d076735b14826f2ecae0c04d22e07a7f8c937b",
+              "size": 77962748,
+              "path": "mods/minecolonies-1.1.1429-1.21.1-snapshot.jar",
+              "url": "/mods/245506/9999542/minecolonies-1.1.1429-1.21.1-snapshot.jar"
+            },
+            "installed": 628,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 3542,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 591,
+              "name": "Domum Ornamentum",
+              "gameEntityId": 527361,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 589,
+              "name": "BlockUI",
+              "gameEntityId": 522992,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 592,
+              "name": "Multi-Piston",
+              "gameEntityId": 303278,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 6291,
+              "name": "TownTalk",
+              "gameEntityId": 900364,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 590,
+              "name": "Structurize",
+              "gameEntityId": 298744,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1796245200000,
+          "update": 1796245200000,
+          "downloadALL": 3933473,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 955399,
+          "name": "GlitchCore",
+          "author": "TheAdubbz TheAdubbz GlitchfiendMods",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/glitchcore",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            }
+          ],
+          "picture": 800761,
+          "pictures": [],
+          "lanName": "glitchcore11",
+          "version": {
+            "id": 8109792,
+            "name": "neoforge-1.21.1-2.1.0.2",
+            "updateDate": 1779124561000,
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "a31c3f36330f19aa538add3d727782a62c9c30ad",
+              "size": 90717,
+              "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+              "url": "/mods/955399/8109792/GlitchCore-neoforge-1.21.1-2.1.0.2.jar"
+            },
+            "installed": 83986,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1789938000000,
+          "update": 1789938000000,
+          "downloadALL": 4720604,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 291874,
+          "name": "Serene Seasons",
+          "author": "Glitchfiend TDWP_FTW TheAdubbz",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/serene-seasons",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 14,
+              "name": "world_biomes",
+              "shortName": "biomes",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            },
+            {
+              "id": 10,
+              "name": "technology_farming",
+              "shortName": "farming",
+              "nesting": 0
+            }
+          ],
+          "picture": 797117,
+          "pictures": [
+            240184,
+            240188,
+            240186,
+            240187,
+            240193,
+            240192,
+            240194,
+            240185,
+            240195,
+            240189,
+            240190,
+            240191
+          ],
+          "lanName": "serene-seasons",
+          "version": {
+            "id": 6182596,
+            "name": "neoforge-1.21.1-10.1.0.3",
+            "updateDate": 1739302548000,
+            "type": "beta",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "8b9034d4c43f880b1f1ebdd3943219de0b0bc4c5",
+              "size": 159205,
+              "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+              "url": "/mods/291874/6182596/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar"
+            },
+            "installed": 60361,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 2689,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 6285,
+              "name": "GlitchCore",
+              "gameEntityId": 955399,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 2,
+              "name": "Fabric API",
+              "gameEntityId": 306612,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1789938000000,
+          "update": 1789938000000,
+          "downloadALL": 4642290,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 388172,
+          "name": "GeckoLib",
+          "author": "spectralstudiosminecraft",
+          "uuid": "7d6a72e4-c34d-11ea-8f8c-b42e996a7d7a",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/geckolib",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            }
+          ],
+          "picture": 909991,
+          "pictures": [],
+          "lanName": "geckolib",
+          "version": {
+            "id": 9939003,
+            "name": "geckolib-neoforge-1.21.1-4.9.6",
+            "updateDate": 1796075539000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+              "size": 639024,
+              "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+              "url": "/mods/388172/9939003/geckolib-neoforge-1.21.1-4.9.6.jar"
+            },
+            "installed": 14402,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 638,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 7506,
+              "name": "Iris/Oculus & GeckoLib Compat",
+              "gameEntityId": 959388,
+              "dependencyType": "incompatible",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1790024400000,
+          "update": 1790024400000,
+          "downloadALL": 23113414,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 627986,
+          "name": "Naturalist",
+          "author": "starfish_studios",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/naturalist",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 23,
+              "name": "world_ores_resources",
+              "shortName": "ores",
+              "nesting": 0
+            },
+            {
+              "id": 14,
+              "name": "world_biomes",
+              "shortName": "biomes",
+              "nesting": 0
+            },
+            {
+              "id": 13,
+              "name": "world_mobs",
+              "shortName": "mobs",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            },
+            {
+              "id": 10,
+              "name": "technology_farming",
+              "shortName": "farming",
+              "nesting": 0
+            }
+          ],
+          "picture": 1515069,
+          "pictures": [
+            324521,
+            324519,
+            324524,
+            324526,
+            324520,
+            324525,
+            324523,
+            324522
+          ],
+          "lanName": "naturalist",
+          "version": {
+            "id": 9280587,
+            "name": "naturalist-2.0.7-neoforge-1.21.1",
+            "updateDate": 1792610870000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "a7f9f6d9991880c377d2248af5c1ea05a0aa1039",
+              "size": 11347884,
+              "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
+              "url": "/mods/627986/9280587/naturalist-2.0.7-neoforge-1.21.1.jar"
+            },
+            "installed": 4849,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 169,
+              "name": "GeckoLib",
+              "gameEntityId": 388172,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1792530000000,
+          "update": 1792530000000,
+          "downloadALL": 627878,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 448233,
+          "name": "Entity Culling FabricForge",
+          "author": "tr9zw",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/entityculling",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 22,
+              "name": "mc_miscellaneous",
+              "shortName": "mixed",
+              "nesting": 0
+            }
+          ],
+          "picture": 787437,
+          "pictures": [],
+          "lanName": "entityculling",
+          "version": {
+            "id": 9752280,
+            "name": "1.12.2-1.21.1 - NeoForge",
+            "updateDate": 1795358395000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b",
+              "size": 1524256,
+              "path": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
+              "url": "/mods/448233/9752280/entityculling-neoforge-1.12.2-mc1.21.1.jar"
+            },
+            "installed": 6030,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 16,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1794517200000,
+          "update": 1794517200000,
+          "downloadALL": 3810094,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 429235,
+          "name": "FerriteCore ((Neo)Forge)",
+          "author": "malte0811",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/ferritecore",
+          "favorite": false,
+          "categories": [],
+          "picture": 821140,
+          "pictures": [],
+          "lanName": "ferritecore",
+          "version": {
+            "id": 7524151,
+            "name": "ferritecore-7.0.3-neoforge",
+            "updateDate": 1769345984000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
+              "size": 121559,
+              "path": "mods/ferritecore-7.0.3-neoforge.jar",
+              "url": "/mods/429235/7524151/ferritecore-7.0.3-neoforge.jar"
+            },
+            "installed": 92916,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 42,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1774299600000,
+          "update": 1774299600000,
+          "downloadALL": 1257717,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 790626,
+          "name": "ModernFix",
+          "author": "embeddedt",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/modernfix",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 15,
+              "name": "server_utility",
+              "shortName": "plugins",
+              "nesting": 0
+            }
+          ],
+          "picture": 808897,
+          "pictures": [],
+          "lanName": "modernfix",
+          "version": {
+            "id": 9861439,
+            "name": "modernfix-neoforge-5.28.0-mc1.21.1",
+            "updateDate": 1795832481000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
+              "size": 643128,
+              "path": "mods/modernfix-neoforge-5.28.0-mc1.21.1.jar",
+              "url": "/mods/790626/9861439/modernfix-neoforge-5.28.0-mc1.21.1.jar"
+            },
+            "installed": 2336,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 69,
+            "name": "26.1.2"
+          },
+          "updated": 1795813200000,
+          "update": 1795813200000,
+          "downloadALL": 1056295,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 274259,
+          "name": "Carry On",
+          "author": "Tschipp Purplicious_Cow",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/carry-on",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 83,
+              "name": "storage",
+              "shortName": "storage",
+              "nesting": 0
+            },
+            {
+              "id": 5,
+              "name": "technology",
+              "shortName": "technology",
+              "nesting": 0
+            }
+          ],
+          "picture": 787817,
+          "pictures": [
+            17751,
+            17737,
+            17743
+          ],
+          "lanName": "carry-on",
+          "version": {
+            "id": 8512888,
+            "name": "carryon-neoforge-1.21.1-2.2.6.13",
+            "updateDate": 1785069608000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "2ceb0d9284525b6cb2a214c88cf6511cab91f601",
+              "size": 361486,
+              "path": "mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
+              "url": "/mods/274259/8512888/carryon-neoforge-1.21.1-2.2.6.13.jar"
+            },
+            "installed": 71229,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 18088,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1785618000000,
+          "update": 1785618000000,
+          "downloadALL": 24457357,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1337167,
+          "name": "Moog's Structure Lib (moogs_structures)",
+          "author": "finndog_123",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/moogs-structure-lib",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            }
+          ],
+          "picture": 1233986,
+          "pictures": [],
+          "lanName": "moogs-structure-lib",
+          "version": {
+            "id": 10031934,
+            "name": "Moog's Structure Lib 4.1.0-1.21+ [NEOFORGE]",
+            "updateDate": 1796382294000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "ad8a4e94521899c1b03bb7bb04fd9a499e068094",
+              "size": 1185326,
+              "path": "mods/MoogsStructureLib-neoforge-1.21.1-4.1.0.jar",
+              "url": "/mods/1337167/10031934/MoogsStructureLib-neoforge-1.21.1-4.1.0.jar"
+            },
+            "installed": 117,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 4,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1787605200000,
+          "update": 1787605200000,
+          "downloadALL": 357818,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 967466,
+          "name": "MNS - Moog's Nether Structures",
+          "author": "finndog_123",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/mns-moogs-nether-structures",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 845134,
+          "pictures": [],
+          "lanName": "mns-moogs-nether-structures",
+          "version": {
+            "id": 8902210,
+            "name": "MoogsNetherStructures-universal-1.21-3.1.1",
+            "updateDate": 1789633382000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 72,
+                "name": "26.3"
+              },
+              {
+                "id": 70,
+                "name": "26.2"
+              },
+              {
+                "id": 69,
+                "name": "26.1.2"
+              },
+              {
+                "id": 68,
+                "name": "26.1.1"
+              },
+              {
+                "id": 67,
+                "name": "26.1"
+              },
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "78845cb7bccaa7812bacce4efdd5481b81b8c347",
+              "size": 3916038,
+              "path": "mods/MoogsNetherStructures-universal-1.21-3.1.1.jar",
+              "url": "/mods/967466/8902210/MoogsNetherStructures-universal-1.21-3.1.1.jar"
+            },
+            "installed": 24246,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              },
+              {
+                "id": 2,
+                "name": "fabric"
+              },
+              {
+                "id": 1,
+                "name": "forge"
+              }
+            ]
+          },
+          "popularity": 3,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 15483,
+              "name": "Moog's Structure Lib (moogs_structures)",
+              "gameEntityId": 1337167,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1782075600000,
+          "update": 1782075600000,
+          "downloadALL": 152866,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1015100,
+          "name": "YUNG's API (NeoForge) [1.20.4-1.21.1 ONLY]",
+          "author": "YUNGNICKYOUNG",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/yungs-api-neoforge",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 846627,
+          "pictures": [],
+          "lanName": "yungs-api-neoforge",
+          "version": {
+            "id": 8894736,
+            "name": "YungsApi-1.21.1-NeoForge-5.1.9",
+            "updateDate": 1789557870000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
+              "size": 413763,
+              "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+              "url": "/mods/1015100/8894736/YungsApi-1.21.1-NeoForge-5.1.9.jar"
+            },
+            "installed": 10554,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1787259600000,
+          "update": 1787259600000,
+          "downloadALL": 62593,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1015118,
+          "name": "YUNG's Better Nether Fortresses (NeoForge)",
+          "author": "YUNGNICKYOUNG",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses-neoforge",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 846640,
+          "pictures": [
+            849901,
+            849900,
+            849902,
+            849899
+          ],
+          "lanName": "yungs-better-nether-fortresses-neoforge",
+          "version": {
+            "id": 6606621,
+            "name": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5",
+            "updateDate": 1748820845000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "4061ece2141475227646649046fc14c2da505922",
+              "size": 609639,
+              "path": "mods/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+              "url": "/mods/1015118/6606621/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar"
+            },
+            "installed": 29761,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 7387,
+              "name": "YUNG's API (NeoForge) [1.20.4-1.21.1 ONLY]",
+              "gameEntityId": 1015100,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1748725200000,
+          "update": 1748725200000,
+          "downloadALL": 33225,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1422283,
+          "name": "BCLib New Dawn",
+          "author": "Raijin2312",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 14,
+              "name": "world_biomes",
+              "shortName": "biomes",
+              "nesting": 0
+            },
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 1582406,
+          "pictures": [],
+          "lanName": "bclib-neoforge",
+          "version": {
+            "id": 10097875,
+            "name": "BCLib-21.0.32 [1.21.1]",
+            "updateDate": 1796592538000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "8c7c9c7489ae915152ab21c0cee609b5e5cc4fb4",
+              "size": 2176447,
+              "path": "mods/bclib-21.0.32.jar",
+              "url": "/mods/1422283/10097875/bclib-21.0.32.jar"
+            },
+            "installed": 0,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 16754,
+              "name": "WunderLib New Dawn",
+              "gameEntityId": 1422273,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 16613,
+              "name": "WorldWeaver New Dawn",
+              "gameEntityId": 1422284,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1792357200000,
+          "update": 1792357200000,
+          "downloadALL": 13896,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1422273,
+          "name": "WunderLib New Dawn",
+          "author": "Raijin2312",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/wunderlib-neoforge",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            }
+          ],
+          "picture": 1307055,
+          "pictures": [],
+          "lanName": "wunderlib-neoforge",
+          "version": {
+            "id": 9172421,
+            "name": "wunderlib-21.0.11",
+            "updateDate": 1791979537000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "58a8354e9ecb70a04b51f080ce3c2864a1cf3700",
+              "size": 378829,
+              "path": "mods/wunderlib-21.0.11.jar",
+              "url": "/mods/1422273/9172421/wunderlib-21.0.11.jar"
+            },
+            "installed": 1298,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1785013200000,
+          "update": 1785013200000,
+          "downloadALL": 13157,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1422284,
+          "name": "WorldWeaver New Dawn",
+          "author": "Raijin2312",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/worldweaver-neoforge",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 14,
+              "name": "world_biomes",
+              "shortName": "biomes",
+              "nesting": 0
+            },
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 1582407,
+          "pictures": [],
+          "lanName": "worldweaver-neoforge",
+          "version": {
+            "id": 10097870,
+            "name": "worldweaver-21.0.35",
+            "updateDate": 1796592530000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "ac944ae344588236924bc20d5c11aee48aee6b26",
+              "size": 2234063,
+              "path": "mods/worldweaver-21.0.35.jar",
+              "url": "/mods/1422284/10097870/worldweaver-21.0.35.jar"
+            },
+            "installed": 6,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 16754,
+              "name": "WunderLib New Dawn",
+              "gameEntityId": 1422273,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1795986000000,
+          "update": 1795986000000,
+          "downloadALL": 13496,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1422293,
+          "name": "BetterNether New Dawn",
+          "author": "Raijin2312",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/betternether-neoforge",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 14,
+              "name": "world_biomes",
+              "shortName": "biomes",
+              "nesting": 0
+            },
+            {
+              "id": 13,
+              "name": "world_mobs",
+              "shortName": "mobs",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 1550945,
+          "pictures": [
+            1307165,
+            1307169,
+            1307162,
+            1307164,
+            1307166,
+            1307168,
+            1307160,
+            1307163,
+            1307167,
+            1307161
+          ],
+          "lanName": "betternether-neoforge",
+          "version": {
+            "id": 10097977,
+            "name": "BetterNether-21.0.33 [1.21.1]",
+            "updateDate": 1796592795000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "5dce9ae52f8ad437d517ce411b8317392a73da7c",
+              "size": 26790430,
+              "path": "mods/BetterNether-21.0.33.jar",
+              "url": "/mods/1422293/10097977/BetterNether-21.0.33.jar"
+            },
+            "installed": 0,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 1,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 16614,
+              "name": "BCLib New Dawn",
+              "gameEntityId": 1422283,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 16754,
+              "name": "WunderLib New Dawn",
+              "gameEntityId": 1422273,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 16613,
+              "name": "WorldWeaver New Dawn",
+              "gameEntityId": 1422284,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1792357200000,
+          "update": 1792357200000,
+          "downloadALL": 6438,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 892382,
+          "name": "MES - Moog's End Structures",
+          "author": "finndog_123 finndog_123 ven_nexus CrobeeHoneyBuns",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 17,
+              "name": "world_dimensions",
+              "shortName": "dimensions",
+              "nesting": 0
+            },
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 844234,
+          "pictures": [],
+          "lanName": "moogs-end-structures",
+          "version": {
+            "id": 10063008,
+            "name": "Moog's End Structures 2.2.0-1.21+ [UNIVERSAL]",
+            "updateDate": 1796488087000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 72,
+                "name": "26.3"
+              },
+              {
+                "id": 70,
+                "name": "26.2"
+              },
+              {
+                "id": 69,
+                "name": "26.1.2"
+              },
+              {
+                "id": 68,
+                "name": "26.1.1"
+              },
+              {
+                "id": 67,
+                "name": "26.1"
+              },
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "f1d19fcd63cdb57701811a7f58bc9b281c9295f5",
+              "size": 3362385,
+              "path": "mods/MoogsEndStructures-universal-1.21-2.2.0.jar",
+              "url": "/mods/892382/10063008/MoogsEndStructures-universal-1.21-2.2.0.jar"
+            },
+            "installed": 790,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              },
+              {
+                "id": 2,
+                "name": "fabric"
+              },
+              {
+                "id": 1,
+                "name": "forge"
+              }
+            ]
+          },
+          "popularity": 3,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 15483,
+              "name": "Moog's Structure Lib (moogs_structures)",
+              "gameEntityId": 1337167,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1779397200000,
+          "update": 1779397200000,
+          "downloadALL": 284266,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 591388,
+          "name": "Incendium",
+          "author": "starmute",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/incendium",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 17,
+              "name": "world_dimensions",
+              "shortName": "dimensions",
+              "nesting": 0
+            },
+            {
+              "id": 14,
+              "name": "world_biomes",
+              "shortName": "biomes",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 821374,
+          "pictures": [],
+          "lanName": "incendium",
+          "version": {
+            "id": 5962249,
+            "name": "_1.21.x_v5.4.4",
+            "updateDate": 1733310982000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "40da6da25ec45c4d88447733255e4281b6f22fef",
+              "size": 4267528,
+              "path": "mods/Incendium_1.21.x_v5.4.4.jar",
+              "url": "/mods/591388/5962249/Incendium_1.21.x_v5.4.4.jar"
+            },
+            "installed": 90164,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              },
+              {
+                "id": 2,
+                "name": "fabric"
+              },
+              {
+                "id": 1,
+                "name": "forge"
+              },
+              {
+                "id": 4,
+                "name": "quilt"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1791752400000,
+          "update": 1791752400000,
+          "downloadALL": 608000,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1689768,
+          "name": "MezzConfig",
+          "author": "mezz",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/mezzconfig",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            }
+          ],
+          "picture": 1546675,
+          "pictures": [],
+          "lanName": "mezzconfig",
+          "version": {
+            "id": 9527937,
+            "name": "mezz_config-1.21.1-neoforge-0.7.1-standalone",
+            "updateDate": 1794238091000,
+            "type": "beta",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60",
+              "size": 347249,
+              "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+              "url": "/mods/1689768/9527937/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
+            },
+            "installed": 47794,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1789851600000,
+          "update": 1789851600000,
+          "downloadALL": 640708,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 238222,
+          "name": "Just Enough Items (JEI)",
+          "author": "mezz",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/jei",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 6,
+              "name": "map_information",
+              "shortName": "maps",
+              "nesting": 0
+            },
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            }
+          ],
+          "picture": 821131,
+          "pictures": [
+            24081,
+            24069,
+            24074,
+            24089
+          ],
+          "lanName": "jei",
+          "version": {
+            "id": 9882346,
+            "name": "jei-1.21.1-neoforge-19.76.1.484",
+            "updateDate": 1795920378000,
+            "type": "beta",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+              "size": 7104181,
+              "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+              "url": "/mods/238222/9882346/jei-1.21.1-neoforge-19.76.1.484.jar"
+            },
+            "installed": 14851,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 74909,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 22113,
+              "name": "MezzConfig",
+              "gameEntityId": 1689768,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 22628,
+              "name": "MezzConfigGUI",
+              "gameEntityId": 1700987,
+              "dependencyType": "optional",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1795813200000,
+          "update": 1795813200000,
+          "downloadALL": 85731081,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 276951,
+          "name": "Comforts",
+          "author": "TheIllusiveC4",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/comforts",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 22,
+              "name": "mc_miscellaneous",
+              "shortName": "mixed",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            }
+          ],
+          "picture": 808844,
+          "pictures": [
+            19858,
+            19840,
+            19853,
+            19845
+          ],
+          "lanName": "comforts",
+          "version": {
+            "id": 7515858,
+            "name": "comforts-neoforge-9.0.5+1.21.1",
+            "updateDate": 1769230405000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "21d6bee3821d62fe3356c51fb1d697871a3087ff",
+              "size": 422658,
+              "path": "mods/comforts-neoforge-9.0.5%2B1.21.1.jar",
+              "url": "/mods/276951/7515858/comforts-neoforge-9.0.5%252B1.21.1.jar"
+            },
+            "installed": 16960,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 1290,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 70,
+            "name": "26.2"
+          },
+          "updated": 1782075600000,
+          "update": 1782075600000,
+          "downloadALL": 3235330,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 636540,
+          "name": "Structory",
+          "author": "botanydev",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/structory",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 13,
+              "name": "world_mobs",
+              "shortName": "mobs",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 821191,
+          "pictures": [],
+          "lanName": "structory",
+          "version": {
+            "id": 7375532,
+            "name": "_1.21.x_v1.3.14",
+            "updateDate": 1766647176000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "dd7943c8498c151347936d4963005a7d2901f328",
+              "size": 1260803,
+              "path": "mods/Structory_1.21.x_v1.3.14.jar",
+              "url": "/mods/636540/7375532/Structory_1.21.x_v1.3.14.jar"
+            },
+            "installed": 204218,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              },
+              {
+                "id": 2,
+                "name": "fabric"
+              },
+              {
+                "id": 1,
+                "name": "forge"
+              },
+              {
+                "id": 4,
+                "name": "quilt"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1774904400000,
+          "update": 1774904400000,
+          "downloadALL": 1825199,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 227874,
+          "name": "Dynamic Lights",
+          "author": "AtomicStryker AtomicStryker LakMoore",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/dynamic-lights",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            }
+          ],
+          "picture": 800432,
+          "pictures": [],
+          "lanName": "dynamic-lights",
+          "version": {
+            "id": 6182439,
+            "name": "dynamiclights-1.21.1.2NF",
+            "updateDate": 1739299583000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "22f928d753ea6a6c05706ff7782c614ad12a75d1",
+              "size": 49110,
+              "path": "mods/dynamiclights-1.21.1.2NF.jar",
+              "url": "/mods/227874/6182439/dynamiclights-1.21.1.2NF.jar"
+            },
+            "installed": 39164,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 1440,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1792443600000,
+          "update": 1792443600000,
+          "downloadALL": 4168445,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 656977,
+          "name": "MVS - Moog's Voyager Structures",
+          "author": "finn3253",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/moogs-voyager-structures",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 844202,
+          "pictures": [
+            433899,
+            433895,
+            433891,
+            433893,
+            433904,
+            433902,
+            433889,
+            433896,
+            433890,
+            433900,
+            433901,
+            433903,
+            433894,
+            433886,
+            433887,
+            433897,
+            433898,
+            433888,
+            433892
+          ],
+          "lanName": "moogs-voyager-structures",
+          "version": {
+            "id": 10069280,
+            "name": "MoogsVoyagerStructures-universal-1.21-5.2.0",
+            "updateDate": 1796507531000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 72,
+                "name": "26.3"
+              },
+              {
+                "id": 70,
+                "name": "26.2"
+              },
+              {
+                "id": 69,
+                "name": "26.1.2"
+              },
+              {
+                "id": 68,
+                "name": "26.1.1"
+              },
+              {
+                "id": 67,
+                "name": "26.1"
+              },
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "7bf523f69cea6374d0d5f44dfc2cfc95cdd1df0a",
+              "size": 2346698,
+              "path": "mods/MoogsVoyagerStructures-universal-1.21-5.2.0.jar",
+              "url": "/mods/656977/10069280/MoogsVoyagerStructures-universal-1.21-5.2.0.jar"
+            },
+            "installed": 745,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              },
+              {
+                "id": 2,
+                "name": "fabric"
+              },
+              {
+                "id": 1,
+                "name": "forge"
+              }
+            ]
+          },
+          "popularity": 4,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 15483,
+              "name": "Moog's Structure Lib (moogs_structures)",
+              "gameEntityId": 1337167,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1783112400000,
+          "update": 1783112400000,
+          "downloadALL": 491267,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1628830,
+          "name": "MOS - Moog's Ocean Structures",
+          "author": "finndog_123",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/mos-moogs-ocean-structures",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 1510776,
+          "pictures": [
+            1510789,
+            1510787,
+            1510790,
+            1510788,
+            1510791,
+            1510778,
+            1510786,
+            1510784,
+            1510777,
+            1510781,
+            1510785,
+            1510783,
+            1510779,
+            1510780,
+            1510782
+          ],
+          "lanName": "mos-moogs-ocean-structures",
+          "version": {
+            "id": 10063570,
+            "name": "MoogsOceanStructures-universal-1.21-1.2.0",
+            "updateDate": 1796489243000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 72,
+                "name": "26.3"
+              },
+              {
+                "id": 70,
+                "name": "26.2"
+              },
+              {
+                "id": 69,
+                "name": "26.1.2"
+              },
+              {
+                "id": 68,
+                "name": "26.1.1"
+              },
+              {
+                "id": 67,
+                "name": "26.1"
+              },
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "e9645643b654f856b08b0b384fb08c3490dac315",
+              "size": 1791722,
+              "path": "mods/MoogsOceanStructures-universal-1.21-1.2.0.jar",
+              "url": "/mods/1628830/10063570/MoogsOceanStructures-universal-1.21-1.2.0.jar"
+            },
+            "installed": 159,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              },
+              {
+                "id": 2,
+                "name": "fabric"
+              },
+              {
+                "id": 1,
+                "name": "forge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 15483,
+              "name": "Moog's Structure Lib (moogs_structures)",
+              "gameEntityId": 1337167,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1786568400000,
+          "update": 1786568400000,
+          "downloadALL": 40023,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1570795,
+          "name": "MMR - Moog's Mineshafts Reimagined",
+          "author": "finndog_123",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/mmr-moogs-mineshafts-reimagined",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 14,
+              "name": "world_biomes",
+              "shortName": "biomes",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 1456721,
+          "pictures": [
+            1456919,
+            1456920,
+            1456921,
+            1456924,
+            1456922,
+            1456925,
+            1456923
+          ],
+          "lanName": "mmr-moogs-mineshafts-reimagined",
+          "version": {
+            "id": 10063007,
+            "name": "Moog's Mineshafts Reimagined 1.2.0-1.21+ [UNIVERSAL]",
+            "updateDate": 1796488086000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 72,
+                "name": "26.3"
+              },
+              {
+                "id": 70,
+                "name": "26.2"
+              },
+              {
+                "id": 69,
+                "name": "26.1.2"
+              },
+              {
+                "id": 68,
+                "name": "26.1.1"
+              },
+              {
+                "id": 67,
+                "name": "26.1"
+              },
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "51d21ab65d21e28b9e937a19033744ed76e8d9d8",
+              "size": 5235385,
+              "path": "mods/MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar",
+              "url": "/mods/1570795/10063007/MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar"
+            },
+            "installed": 0,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              },
+              {
+                "id": 2,
+                "name": "fabric"
+              },
+              {
+                "id": 1,
+                "name": "forge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 15483,
+              "name": "Moog's Structure Lib (moogs_structures)",
+              "gameEntityId": 1337167,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1782248400000,
+          "update": 1782248400000,
+          "downloadALL": 19605,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 618298,
+          "name": "Sophisticated Core",
+          "author": "p3pp3rf1y",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            }
+          ],
+          "picture": 821151,
+          "pictures": [],
+          "lanName": "sophisticated-core",
+          "version": {
+            "id": 10109396,
+            "name": "sophisticatedcore-1.21.1-1.5.46.2518",
+            "updateDate": 1796637181000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "2050b01cf10ac86d1fdb2d95c49691388b0c8260",
+              "size": 1881496,
+              "path": "mods/sophisticatedcore-1.21.1-1.5.46.2518.jar",
+              "url": "/mods/618298/10109396/sophisticatedcore-1.21.1-1.5.46.2518.jar"
+            },
+            "installed": 7,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1795899600000,
+          "update": 1795899600000,
+          "downloadALL": 4916761,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 527361,
+          "name": "Domum Ornamentum",
+          "author": "oriononline",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            }
+          ],
+          "picture": 821335,
+          "pictures": [],
+          "lanName": "domum-ornamentum",
+          "version": {
+            "id": 9394376,
+            "name": "domum-ornamentum-1.0.237-snapshot-main",
+            "updateDate": 1793535762000,
+            "type": "beta",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "49b92eb1f5b20fb127406fb848a62cb6afdcfea3",
+              "size": 1151617,
+              "path": "mods/domum-ornamentum-1.0.237-snapshot-main.jar",
+              "url": "/mods/527361/9394376/domum-ornamentum-1.0.237-snapshot-main.jar"
+            },
+            "installed": 3807,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1788037200000,
+          "update": 1788037200000,
+          "downloadALL": 913903,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 422301,
+          "name": "Sophisticated Backpacks",
+          "author": "p3pp3rf1y",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 83,
+              "name": "storage",
+              "shortName": "storage",
+              "nesting": 0
+            },
+            {
+              "id": 4,
+              "name": "armor_weapons_tools",
+              "shortName": "military",
+              "nesting": 0
+            }
+          ],
+          "picture": 821142,
+          "pictures": [
+            197508,
+            197505,
+            223952,
+            223953,
+            193624,
+            197502,
+            223956,
+            223954,
+            193623,
+            197503,
+            271675,
+            223950,
+            223957,
+            1109864,
+            236988,
+            197504,
+            193622,
+            223951,
+            223955,
+            197507,
+            223949,
+            223948,
+            197506,
+            223947,
+            193031,
+            236987,
+            193030,
+            193029,
+            236986,
+            193032,
+            197509,
+            193028,
+            197500,
+            193027,
+            197499,
+            197501
+          ],
+          "lanName": "sophisticated-backpacks",
+          "version": {
+            "id": 10109389,
+            "name": "sophisticatedbackpacks-1.21.1-3.26.25.2272",
+            "updateDate": 1796637163000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "ae924997da3db26ab9ca6b83f70346f2629728c6",
+              "size": 1377919,
+              "path": "mods/sophisticatedbackpacks-1.21.1-3.26.25.2272.jar",
+              "url": "/mods/422301/10109389/sophisticatedbackpacks-1.21.1-3.26.25.2272.jar"
+            },
+            "installed": 13,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 392,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 6428,
+              "name": "Sawmill",
+              "gameEntityId": 964817,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 5542,
+              "name": "Item Borders [NeoForge]",
+              "gameEntityId": 513769,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 1168,
+              "name": "Crafting Tweaks",
+              "gameEntityId": 233071,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 4917,
+              "name": "Chipped",
+              "gameEntityId": 456956,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 13101,
+              "name": "TrashSlot",
+              "gameEntityId": 235577,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 4,
+              "name": "Just Enough Items (JEI)",
+              "gameEntityId": 238222,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 2365,
+              "name": "Sophisticated Core",
+              "gameEntityId": 618298,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 472,
+              "name": "Curios API",
+              "gameEntityId": 309927,
+              "dependencyType": "optional",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1796504400000,
+          "update": 1796504400000,
+          "downloadALL": 8242630,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1170464,
+          "name": "Reskillable Reimagined",
+          "author": "Bandit_Bytes",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/reskillable-reimagined",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 4,
+              "name": "armor_weapons_tools",
+              "shortName": "military",
+              "nesting": 0
+            }
+          ],
+          "picture": 997783,
+          "pictures": [
+            1287416,
+            1287415,
+            1287417
+          ],
+          "lanName": "reskillable-reimagined",
+          "version": {
+            "id": 9657651,
+            "name": "reskillable-4.1.6-1.21.1",
+            "updateDate": 1794873913000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "7055f8337939073e313b62e139e88081df282d49",
+              "size": 276430,
+              "path": "mods/reskillable-4.1.6-1.21.1.jar",
+              "url": "/mods/1170464/9657651/reskillable-4.1.6-1.21.1.jar"
+            },
+            "installed": 32,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 69,
+            "name": "26.1.2"
+          },
+          "updated": 1789506000000,
+          "update": 1789506000000,
+          "downloadALL": 17850,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 884483,
+          "name": "Tough Beginnings",
+          "author": "spectrejks spectrejks",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/tough-beginnings",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 23,
+              "name": "world_ores_resources",
+              "shortName": "ores",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 4,
+              "name": "armor_weapons_tools",
+              "shortName": "military",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            },
+            {
+              "id": 10,
+              "name": "technology_farming",
+              "shortName": "farming",
+              "nesting": 0
+            }
+          ],
+          "picture": 802466,
+          "pictures": [],
+          "lanName": "tough-beginnings",
+          "version": {
+            "id": 5936270,
+            "name": "tough_beginnings-1.9.4-neoforge-1.21.1",
+            "updateDate": 1732533487000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "cef8e95ba644c068f2a8d538eb4988fd588f03f0",
+              "size": 2595488,
+              "path": "mods/tough_beginnings-1.9.4-neoforge-1.21.1.jar",
+              "url": "/mods/884483/5936270/tough_beginnings-1.9.4-neoforge-1.21.1.jar"
+            },
+            "installed": 550,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 1,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1732482000000,
+          "update": 1732482000000,
+          "downloadALL": 8632,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1277786,
+          "name": "Overgeared",
+          "author": "stirdrem",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/overgeared",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 4,
+              "name": "armor_weapons_tools",
+              "shortName": "military",
+              "nesting": 0
+            }
+          ],
+          "picture": 1128147,
+          "pictures": [
+            1128604,
+            1128603
+          ],
+          "lanName": "overgeared",
+          "version": {
+            "id": 9827796,
+            "name": "overgeared-neoforge-1.21.1-1.7.2.1",
+            "updateDate": 1795703289000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "2afeaa2f1cafbc44309ff31ea0b8734c01cb2265",
+              "size": 1646256,
+              "path": "mods/overgeared-neoforge-1.21.1-1.7.2.1.jar",
+              "url": "/mods/1277786/9827796/overgeared-neoforge-1.21.1-1.7.2.1.jar"
+            },
+            "installed": 102,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1794517200000,
+          "update": 1794517200000,
+          "downloadALL": 17539,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        }
+      ],
+      "resourcePacks": [
+        {
+          "stateGameElement": "active",
+          "id": 453763,
+          "name": "Fresh Animations",
+          "author": "freshlx_official",
+          "linkProject": "https://www.curseforge.com/minecraft/texture-packs/fresh-animations",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 47,
+              "name": "animated",
+              "shortName": "animated",
+              "nesting": 0
+            },
+            {
+              "id": 50,
+              "name": "modern",
+              "shortName": "modern",
+              "nesting": 0
+            },
+            {
+              "id": 41,
+              "name": "sixteen_x",
+              "shortName": "16x",
+              "nesting": 0
+            },
+            {
+              "id": 53,
+              "name": "traditional",
+              "shortName": "traditional",
+              "nesting": 0
+            },
+            {
+              "id": 54,
+              "name": "miscellaneous",
+              "shortName": "miscellaneous",
+              "nesting": 0
+            }
+          ],
+          "picture": 1200896,
+          "pictures": [
+            229718,
+            229714,
+            229719,
+            229717,
+            229713,
+            229724,
+            229726,
+            229723,
+            229725,
+            213112,
+            230700,
+            280677,
+            229715,
+            229716,
+            229721,
+            229720,
+            280678
+          ],
+          "lanName": "fresh-animations",
+          "version": {
+            "id": 9394023,
+            "name": "_v1.11.2_1.20",
+            "updateDate": 1793532516000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              },
+              {
+                "id": 51,
+                "name": "1.20.6"
+              },
+              {
+                "id": 50,
+                "name": "1.20.5"
+              },
+              {
+                "id": 49,
+                "name": "1.20.4"
+              },
+              {
+                "id": 48,
+                "name": "1.20.3"
+              },
+              {
+                "id": 47,
+                "name": "1.20.2"
+              },
+              {
+                "id": 46,
+                "name": "1.20.1"
+              },
+              {
+                "id": 45,
+                "name": "1.20"
+              }
+            ],
+            "metadata": {
+              "sha1": "11d1c5b5b61b64b9364d69faf8707a161d00e163",
+              "size": 746483,
+              "path": "resourcepacks/FreshAnimations_v1.11.2_1.20.zip",
+              "url": "/resourcepacks/453763/9394023/FreshAnimations_v1.11.2_1.20.zip"
+            },
+            "installed": 109512,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": []
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1793480400000,
+          "update": 1793480400000,
+          "downloadALL": 14901207,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1341782,
+          "name": "Glowing Ores Plus",
+          "author": "d_de_diego_d",
+          "linkProject": "https://www.curseforge.com/minecraft/texture-packs/glowing-ores-plus",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 22,
+              "name": "mc_miscellaneous",
+              "shortName": "mixed",
+              "nesting": 0
+            },
+            {
+              "id": 47,
+              "name": "animated",
+              "shortName": "animated",
+              "nesting": 0
+            },
+            {
+              "id": 50,
+              "name": "modern",
+              "shortName": "modern",
+              "nesting": 0
+            },
+            {
+              "id": 41,
+              "name": "sixteen_x",
+              "shortName": "16x",
+              "nesting": 0
+            }
+          ],
+          "picture": 1215295,
+          "pictures": [
+            1215330,
+            1215333,
+            1215332,
+            1216509,
+            1215331
+          ],
+          "lanName": "glowing-ores-plus",
+          "version": {
+            "id": 9434777,
+            "name": "Glowing-Ores-Plus-v20.0.0",
+            "updateDate": 1793806372000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 72,
+                "name": "26.3"
+              },
+              {
+                "id": 70,
+                "name": "26.2"
+              },
+              {
+                "id": 69,
+                "name": "26.1.2"
+              },
+              {
+                "id": 68,
+                "name": "26.1.1"
+              },
+              {
+                "id": 67,
+                "name": "26.1"
+              },
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              },
+              {
+                "id": 51,
+                "name": "1.20.6"
+              },
+              {
+                "id": 50,
+                "name": "1.20.5"
+              },
+              {
+                "id": 49,
+                "name": "1.20.4"
+              },
+              {
+                "id": 48,
+                "name": "1.20.3"
+              },
+              {
+                "id": 47,
+                "name": "1.20.2"
+              },
+              {
+                "id": 46,
+                "name": "1.20.1"
+              },
+              {
+                "id": 45,
+                "name": "1.20"
+              },
+              {
+                "id": 44,
+                "name": "1.19.4"
+              },
+              {
+                "id": 43,
+                "name": "1.19.3"
+              },
+              {
+                "id": 38,
+                "name": "1.19.2"
+              },
+              {
+                "id": 37,
+                "name": "1.19.1"
+              },
+              {
+                "id": 36,
+                "name": "1.19"
+              },
+              {
+                "id": 35,
+                "name": "1.18.2"
+              },
+              {
+                "id": 34,
+                "name": "1.18.1"
+              },
+              {
+                "id": 33,
+                "name": "1.18"
+              },
+              {
+                "id": 32,
+                "name": "1.17.1"
+              },
+              {
+                "id": 39,
+                "name": "1.17"
+              },
+              {
+                "id": 31,
+                "name": "1.16.5"
+              },
+              {
+                "id": 30,
+                "name": "1.16.4"
+              },
+              {
+                "id": 29,
+                "name": "1.16.3"
+              },
+              {
+                "id": 28,
+                "name": "1.16.2"
+              },
+              {
+                "id": 27,
+                "name": "1.16.1"
+              },
+              {
+                "id": 40,
+                "name": "1.16"
+              },
+              {
+                "id": 26,
+                "name": "1.15.2"
+              },
+              {
+                "id": 25,
+                "name": "1.15.1"
+              },
+              {
+                "id": 24,
+                "name": "1.15"
+              },
+              {
+                "id": 23,
+                "name": "1.14.4"
+              },
+              {
+                "id": 22,
+                "name": "1.14.3"
+              },
+              {
+                "id": 21,
+                "name": "1.14.2"
+              },
+              {
+                "id": 42,
+                "name": "1.14.1"
+              },
+              {
+                "id": 41,
+                "name": "1.14"
+              },
+              {
+                "id": 19,
+                "name": "1.13.2"
+              },
+              {
+                "id": 1,
+                "name": "1.12.2"
+              },
+              {
+                "id": 2,
+                "name": "1.12.1"
+              },
+              {
+                "id": 3,
+                "name": "1.12"
+              },
+              {
+                "id": 4,
+                "name": "1.11.2"
+              },
+              {
+                "id": 5,
+                "name": "1.11"
+              },
+              {
+                "id": 6,
+                "name": "1.10.2"
+              },
+              {
+                "id": 20,
+                "name": "1.10"
+              },
+              {
+                "id": 7,
+                "name": "1.9.4"
+              },
+              {
+                "id": 8,
+                "name": "1.9"
+              },
+              {
+                "id": 9,
+                "name": "1.8.9"
+              },
+              {
+                "id": 10,
+                "name": "1.8.8"
+              },
+              {
+                "id": 11,
+                "name": "1.8"
+              }
+            ],
+            "metadata": {
+              "sha1": "b9f70ec4c8e0d49c7e241598e33bdabaf306aea6",
+              "size": 677349,
+              "path": "resourcepacks/Glowing-Ores-Plus-v20.0.0.zip",
+              "url": "/resourcepacks/1341782/9434777/Glowing-Ores-Plus-v20.0.0.zip"
+            },
+            "installed": 94183,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": []
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1793739600000,
+          "update": 1793739600000,
+          "downloadALL": 2388672,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1153791,
+          "name": "AmbientSound6 Sounds Pack",
+          "author": "AS12",
+          "linkProject": "https://www.curseforge.com/minecraft/texture-packs/ambience-sounds-pack",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 22,
+              "name": "mc_miscellaneous",
+              "shortName": "mixed",
+              "nesting": 0
+            },
+            {
+              "id": 41,
+              "name": "sixteen_x",
+              "shortName": "16x",
+              "nesting": 0
+            },
+            {
+              "id": 53,
+              "name": "traditional",
+              "shortName": "traditional",
+              "nesting": 0
+            }
+          ],
+          "picture": 988659,
+          "pictures": [],
+          "lanName": "ambience-sounds-pack",
+          "version": {
+            "id": 9927923,
+            "name": "AmbientSound6_R16",
+            "updateDate": 1796025651000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 72,
+                "name": "26.3"
+              },
+              {
+                "id": 70,
+                "name": "26.2"
+              },
+              {
+                "id": 69,
+                "name": "26.1.2"
+              },
+              {
+                "id": 68,
+                "name": "26.1.1"
+              },
+              {
+                "id": 67,
+                "name": "26.1"
+              },
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              },
+              {
+                "id": 51,
+                "name": "1.20.6"
+              },
+              {
+                "id": 50,
+                "name": "1.20.5"
+              },
+              {
+                "id": 49,
+                "name": "1.20.4"
+              },
+              {
+                "id": 48,
+                "name": "1.20.3"
+              },
+              {
+                "id": 47,
+                "name": "1.20.2"
+              },
+              {
+                "id": 46,
+                "name": "1.20.1"
+              },
+              {
+                "id": 45,
+                "name": "1.20"
+              },
+              {
+                "id": 44,
+                "name": "1.19.4"
+              },
+              {
+                "id": 43,
+                "name": "1.19.3"
+              },
+              {
+                "id": 38,
+                "name": "1.19.2"
+              },
+              {
+                "id": 37,
+                "name": "1.19.1"
+              },
+              {
+                "id": 36,
+                "name": "1.19"
+              },
+              {
+                "id": 35,
+                "name": "1.18.2"
+              },
+              {
+                "id": 34,
+                "name": "1.18.1"
+              },
+              {
+                "id": 33,
+                "name": "1.18"
+              },
+              {
+                "id": 32,
+                "name": "1.17.1"
+              },
+              {
+                "id": 39,
+                "name": "1.17"
+              }
+            ],
+            "metadata": {
+              "sha1": "230c82797700e9b92bd35dfdbf0a1f6e5b50f4e0",
+              "size": 48739952,
+              "path": "resourcepacks/AmbientSound6_R16.zip",
+              "url": "/resourcepacks/1153791/9927923/AmbientSound6_R16.zip"
+            },
+            "installed": 6732,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": []
+          },
+          "popularity": 3,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1795986000000,
+          "update": 1795986000000,
+          "downloadALL": 292685,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        }
+      ],
+      "maps": [],
+      "shaderpacks": [
+        {
+          "stateGameElement": "active",
+          "id": 322506,
+          "name": "BSL Shaders16",
+          "author": "capttatsu",
+          "uuid": "425fe2ba-b049-11e9-9fef-002590a1379b",
+          "linkProject": "https://www.curseforge.com/minecraft/customization/bsl-shaders",
+          "favorite": false,
+          "categories": [],
+          "picture": 451244,
+          "pictures": [
+            352158
+          ],
+          "lanName": "bsl-shaders",
+          "version": {
+            "id": 5905130,
+            "name": "BSL_v8.4",
+            "updateDate": 1731666411000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              },
+              {
+                "id": 51,
+                "name": "1.20.6"
+              },
+              {
+                "id": 50,
+                "name": "1.20.5"
+              },
+              {
+                "id": 49,
+                "name": "1.20.4"
+              },
+              {
+                "id": 48,
+                "name": "1.20.3"
+              },
+              {
+                "id": 47,
+                "name": "1.20.2"
+              },
+              {
+                "id": 46,
+                "name": "1.20.1"
+              },
+              {
+                "id": 45,
+                "name": "1.20"
+              },
+              {
+                "id": 44,
+                "name": "1.19.4"
+              },
+              {
+                "id": 35,
+                "name": "1.18.2"
+              },
+              {
+                "id": 32,
+                "name": "1.17.1"
+              },
+              {
+                "id": 31,
+                "name": "1.16.5"
+              },
+              {
+                "id": 26,
+                "name": "1.15.2"
+              },
+              {
+                "id": 23,
+                "name": "1.14.4"
+              },
+              {
+                "id": 19,
+                "name": "1.13.2"
+              },
+              {
+                "id": 1,
+                "name": "1.12.2"
+              },
+              {
+                "id": 4,
+                "name": "1.11.2"
+              },
+              {
+                "id": 6,
+                "name": "1.10.2"
+              },
+              {
+                "id": 7,
+                "name": "1.9.4"
+              },
+              {
+                "id": 9,
+                "name": "1.8.9"
+              },
+              {
+                "id": 12,
+                "name": "1.7.10"
+              }
+            ],
+            "metadata": {
+              "sha1": "5338f80a9d833f6bfff4c06bdd0d6691abe9f7d1",
+              "size": 1100231,
+              "path": "shaderpacks/BSL_v8.4.zip",
+              "url": "/shaderpacks/322506/5905130/BSL_v8.4.zip"
+            },
+            "installed": 1965224,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": []
+          },
+          "popularity": 5,
+          "downloadMonth": 4674,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 3463,
+              "name": "Optifine",
+              "gameEntityId": 9999999,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1746698048000,
+          "update": 1746698048000,
+          "downloadALL": 16858132,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "no_active",
+          "id": 678384,
+          "name": "Solas Shader",
+          "author": "septonious",
+          "linkProject": "https://www.curseforge.com/minecraft/customization/solas-shader",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 71,
+              "name": "configuration",
+              "shortName": "configuration",
+              "nesting": 0
+            }
+          ],
+          "picture": 451237,
+          "pictures": [
+            373797,
+            353552,
+            378492,
+            408812,
+            373798,
+            353551,
+            378493
+          ],
+          "lanName": "solas-shader",
+          "version": {
+            "id": 9404497,
+            "name": "Solas-Shader-V3.9",
+            "updateDate": 1793610106000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 72,
+                "name": "26.3"
+              },
+              {
+                "id": 70,
+                "name": "26.2"
+              },
+              {
+                "id": 69,
+                "name": "26.1.2"
+              },
+              {
+                "id": 68,
+                "name": "26.1.1"
+              },
+              {
+                "id": 67,
+                "name": "26.1"
+              },
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              },
+              {
+                "id": 51,
+                "name": "1.20.6"
+              },
+              {
+                "id": 50,
+                "name": "1.20.5"
+              },
+              {
+                "id": 49,
+                "name": "1.20.4"
+              },
+              {
+                "id": 48,
+                "name": "1.20.3"
+              },
+              {
+                "id": 47,
+                "name": "1.20.2"
+              },
+              {
+                "id": 46,
+                "name": "1.20.1"
+              },
+              {
+                "id": 45,
+                "name": "1.20"
+              },
+              {
+                "id": 44,
+                "name": "1.19.4"
+              },
+              {
+                "id": 43,
+                "name": "1.19.3"
+              },
+              {
+                "id": 38,
+                "name": "1.19.2"
+              },
+              {
+                "id": 37,
+                "name": "1.19.1"
+              },
+              {
+                "id": 36,
+                "name": "1.19"
+              },
+              {
+                "id": 35,
+                "name": "1.18.2"
+              },
+              {
+                "id": 34,
+                "name": "1.18.1"
+              },
+              {
+                "id": 33,
+                "name": "1.18"
+              },
+              {
+                "id": 32,
+                "name": "1.17.1"
+              },
+              {
+                "id": 39,
+                "name": "1.17"
+              },
+              {
+                "id": 31,
+                "name": "1.16.5"
+              },
+              {
+                "id": 30,
+                "name": "1.16.4"
+              },
+              {
+                "id": 29,
+                "name": "1.16.3"
+              },
+              {
+                "id": 28,
+                "name": "1.16.2"
+              },
+              {
+                "id": 27,
+                "name": "1.16.1"
+              },
+              {
+                "id": 40,
+                "name": "1.16"
+              },
+              {
+                "id": 26,
+                "name": "1.15.2"
+              },
+              {
+                "id": 25,
+                "name": "1.15.1"
+              },
+              {
+                "id": 24,
+                "name": "1.15"
+              },
+              {
+                "id": 23,
+                "name": "1.14.4"
+              },
+              {
+                "id": 22,
+                "name": "1.14.3"
+              },
+              {
+                "id": 21,
+                "name": "1.14.2"
+              },
+              {
+                "id": 42,
+                "name": "1.14.1"
+              },
+              {
+                "id": 41,
+                "name": "1.14"
+              },
+              {
+                "id": 19,
+                "name": "1.13.2"
+              },
+              {
+                "id": 1,
+                "name": "1.12.2"
+              }
+            ],
+            "metadata": {
+              "sha1": "5fb192fc0e679bdf3a6f38cf1290510310c2ef3c",
+              "size": 1248513,
+              "path": "shaderpacks/Solas-Shader-V3.9.zip",
+              "url": "/shaderpacks/678384/9404497/Solas-Shader-V3.9.zip"
+            },
+            "installed": 84001,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": []
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 3463,
+              "name": "Optifine",
+              "gameEntityId": 9999999,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1746751859000,
+          "update": 1746751859000,
+          "downloadALL": 2935383,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        }
+      ],
+      "gameVersionDTO": {
+        "id": 53,
+        "name": "1.21.1"
+      },
+      "minecraftVersionName": {
+        "id": 2152,
+        "name": "21.1.268"
+      },
+      "id": -621051537022,
+      "name": "1.0",
+      "available": false,
+      "remove": false,
+      "minecraftVersionTypes": [
+        {
+          "id": 5,
+          "name": "neoForge"
+        }
+      ]
+    },
+    "userInstall": false,
+    "populateStatus": false,
+    "available": false,
+    "parser": false,
+    "notExists": false,
+    "totalComments": 0
+  },
+  "source": "local_version_repo",
+  "jar": "1.21.1",
+  "skinVersion": false
+}
