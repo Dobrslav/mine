@@ -1,0 +1,318 @@
+---- Minecraft Crash Report ----
+// Why is it breaking :(
+
+Time: 2026-12-13 17:54:59
+Description: Mod loading failures have occurred; consult the issue messages for more details
+
+net.neoforged.neoforge.logging.CrashReportExtender$ModLoadingCrashException: Mod loading has failed
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredHolder.value(DeferredHolder.java:103) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+-- Mod loading issue for: coffee_delight --
+Details:
+	Mod file: /home/dobroslav/.minecraft/versions/Atmolamp/mods/coffee_delight-1.4.1.jar
+	Failure message: Coffee Delight (coffee_delight) encountered an error while dispatching the net.neoforged.neoforge.registries.RegisterEvent event
+		java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:block / farmersdelight:cabbages]
+	Mod version: 1.4.1
+	Mod issues URL: https://github.com/lcyzsdh/CoffeeDelight-NeoForge/issues
+	Exception message: java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:block / farmersdelight:cabbages]
+Stacktrace:
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredHolder.value(DeferredHolder.java:103) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredHolder.get(DeferredHolder.java:117) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/coffee_delight@1.4.1/lcyzsdh.coffee_delight.registry.BlockRegistry.lambda$static$0(BlockRegistry.java:24) ~[coffee_delight-1.4.1.jar%23241!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister$Blocks.lambda$register$0(DeferredRegister.java:417) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.lambda$register$1(DeferredRegister.java:234) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.lambda$addEntries$2(DeferredRegister.java:375) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.RegisterEvent.register(RegisterEvent.java:48) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.addEntries(DeferredRegister.java:375) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.md864eac$modernfix$lambda$postWithProgressBar$0$0(GameData.java:1037) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.redirect$zne000$modernfix$postWithProgressBar(GameData.java:1033) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.postRegisterEvents(GameData.java:92) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.internal.CommonModLoader.lambda$begin$0(CommonModLoader.java:54) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?] {}
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?] {}
+
+
+-- Mod loading issue for: coffee_delight --
+Details:
+	Mod file: /home/dobroslav/.minecraft/versions/Atmolamp/mods/coffee_delight-1.4.1.jar
+	Failure message: Coffee Delight (coffee_delight) encountered an error while dispatching the net.neoforged.neoforge.registries.RegisterEvent event
+		java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:block / coffee_delight:coffee_block]
+	Mod version: 1.4.1
+	Mod issues URL: https://github.com/lcyzsdh/CoffeeDelight-NeoForge/issues
+	Exception message: java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:block / coffee_delight:coffee_block]
+Stacktrace:
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredHolder.value(DeferredHolder.java:103) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredHolder.get(DeferredHolder.java:117) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/coffee_delight@1.4.1/lcyzsdh.coffee_delight.registry.ItemRegistry.lambda$static$4(ItemRegistry.java:29) ~[coffee_delight-1.4.1.jar%23241!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister$Items.lambda$register$0(DeferredRegister.java:515) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.lambda$register$1(DeferredRegister.java:234) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.lambda$addEntries$2(DeferredRegister.java:375) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.RegisterEvent.register(RegisterEvent.java:48) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.addEntries(DeferredRegister.java:375) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.md864eac$modernfix$lambda$postWithProgressBar$0$0(GameData.java:1037) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.redirect$zne000$modernfix$postWithProgressBar(GameData.java:1033) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.postRegisterEvents(GameData.java:92) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.internal.CommonModLoader.lambda$begin$0(CommonModLoader.java:54) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?] {}
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?] {}
+
+
+-- Mod loading issue for: coffee_delight --
+Details:
+	Mod file: /home/dobroslav/.minecraft/versions/Atmolamp/mods/coffee_delight-1.4.1.jar
+	Failure message: Coffee Delight (coffee_delight) encountered an error while dispatching the net.neoforged.neoforge.registries.RegisterEvent event
+		java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:block / coffee_delight:cuccumela_pot]
+	Mod version: 1.4.1
+	Mod issues URL: https://github.com/lcyzsdh/CoffeeDelight-NeoForge/issues
+	Exception message: java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:block / coffee_delight:cuccumela_pot]
+Stacktrace:
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredHolder.value(DeferredHolder.java:103) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredHolder.get(DeferredHolder.java:117) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/coffee_delight@1.4.1/lcyzsdh.coffee_delight.registry.BlockEntityRegistry.lambda$static$0(BlockEntityRegistry.java:14) ~[coffee_delight-1.4.1.jar%23241!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.lambda$register$0(DeferredRegister.java:215) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.lambda$register$1(DeferredRegister.java:234) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.lambda$addEntries$2(DeferredRegister.java:375) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.RegisterEvent.register(RegisterEvent.java:48) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.addEntries(DeferredRegister.java:375) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.md864eac$modernfix$lambda$postWithProgressBar$0$0(GameData.java:1037) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.redirect$zne000$modernfix$postWithProgressBar(GameData.java:1033) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.postRegisterEvents(GameData.java:92) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.internal.CommonModLoader.lambda$begin$0(CommonModLoader.java:54) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?] {}
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?] {}
+
+
+-- Mod loading issue for: create --
+Details:
+	Caused by 0: java.lang.ExceptionInInitializerError
+		at TRANSFORMER/create@6.0.10/com.simibubi.create.Create.onRegister(Create.java:200) ~[create-1.21.1-6.0.10.jar%23243!/:6.0.10] {re:classloading,re:mixin}
+		at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%2396!/:?] {}
+		at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%2396!/:?] {}
+		at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342) ~[bus-8.0.5.jar%2396!/:?] {}
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+		at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.md864eac$modernfix$lambda$postWithProgressBar$0$0(GameData.java:1037) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+		at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+		at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+		at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.redirect$zne000$modernfix$postWithProgressBar(GameData.java:1033) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+		at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.postRegisterEvents(GameData.java:92) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+		at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.internal.CommonModLoader.lambda$begin$0(CommonModLoader.java:54) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+		at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?] {}
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?] {}
+		at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?] {}
+
+	Mod file: /home/dobroslav/.minecraft/versions/Atmolamp/mods/create-1.21.1-6.0.10.jar
+	Failure message: Create (create) encountered an error while dispatching the net.neoforged.neoforge.registries.RegisterEvent event
+		java.lang.ExceptionInInitializerError: null
+	Mod version: 6.0.10
+	Mod issues URL: https://github.com/Creators-of-Create/Create/issues
+	Exception message: java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:item / create:brass_hand]
+Stacktrace:
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredHolder.value(DeferredHolder.java:103) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredHolder.get(DeferredHolder.java:117) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/Registrate.MC1._21._67@1.3.0+67/com.tterrag.registrate.util.entry.ItemProviderEntry.asItem(ItemProviderEntry.java:34) ~[Registrate-MC1.21-1.3.0+67.jar%23304!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.ItemStack.<init>(ItemStack.java:258) ~[client-1.21.1-20240808.144430-srg.jar%23228!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:geckolib.mixins.json:common.ItemStackMixin from mod geckolib,pl:mixin:APP:glitchcore.mixins.json:MixinItemStack from mod glitchcore,pl:mixin:APP:overgeared.mixins.json:ItemStackMixin from mod overgeared,pl:mixin:APP:overgeared.mixins.json:ItemStackStackingMixin from mod overgeared,pl:mixin:APP:overgeared.neoforge.mixins.json:ItemStackBreakMixin from mod overgeared,pl:mixin:APP:create.mixins.json:ItemStackMixin from mod create,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.item.ItemStack.<init>(ItemStack.java:242) ~[client-1.21.1-20240808.144430-srg.jar%23228!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:geckolib.mixins.json:common.ItemStackMixin from mod geckolib,pl:mixin:APP:glitchcore.mixins.json:MixinItemStack from mod glitchcore,pl:mixin:APP:overgeared.mixins.json:ItemStackMixin from mod overgeared,pl:mixin:APP:overgeared.mixins.json:ItemStackStackingMixin from mod overgeared,pl:mixin:APP:overgeared.neoforge.mixins.json:ItemStackBreakMixin from mod overgeared,pl:mixin:APP:create.mixins.json:ItemStackMixin from mod create,pl:mixin:A}
+	at TRANSFORMER/Registrate.MC1._21._67@1.3.0+67/com.tterrag.registrate.util.entry.ItemProviderEntry.asStack(ItemProviderEntry.java:17) ~[Registrate-MC1.21-1.3.0+67.jar%23304!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/create@6.0.10/com.simibubi.create.foundation.advancement.CreateAdvancement$Builder.icon(CreateAdvancement.java:156) ~[create-1.21.1-6.0.10.jar%23243!/:6.0.10] {re:classloading}
+	at TRANSFORMER/create@6.0.10/com.simibubi.create.foundation.advancement.AllAdvancements.lambda$static$0(AllAdvancements.java:55) ~[create-1.21.1-6.0.10.jar%23243!/:6.0.10] {re:mixin,re:classloading}
+	at TRANSFORMER/create@6.0.10/com.simibubi.create.foundation.advancement.CreateAdvancement.<init>(CreateAdvancement.java:50) ~[create-1.21.1-6.0.10.jar%23243!/:6.0.10] {re:mixin,re:classloading}
+	at TRANSFORMER/create@6.0.10/com.simibubi.create.foundation.advancement.AllAdvancements.create(AllAdvancements.java:686) ~[create-1.21.1-6.0.10.jar%23243!/:6.0.10] {re:mixin,re:classloading}
+	at TRANSFORMER/create@6.0.10/com.simibubi.create.foundation.advancement.AllAdvancements.<clinit>(AllAdvancements.java:55) ~[create-1.21.1-6.0.10.jar%23243!/:6.0.10] {re:mixin,re:classloading}
+	at TRANSFORMER/create@6.0.10/com.simibubi.create.Create.onRegister(Create.java:200) ~[create-1.21.1-6.0.10.jar%23243!/:6.0.10] {re:classloading,re:mixin}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.md864eac$modernfix$lambda$postWithProgressBar$0$0(GameData.java:1037) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.redirect$zne000$modernfix$postWithProgressBar(GameData.java:1033) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.postRegisterEvents(GameData.java:92) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.internal.CommonModLoader.lambda$begin$0(CommonModLoader.java:54) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?] {}
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?] {}
+
+
+-- Mod loading issue for: minecolonies --
+Details:
+	Mod file: /home/dobroslav/.minecraft/versions/Atmolamp/mods/minecolonies-1.1.1429-1.21.1-snapshot.jar
+	Failure message: MineColonies (minecolonies) encountered an error while dispatching the net.neoforged.neoforge.registries.RegisterEvent event
+		java.lang.NullPointerException: null
+	Mod version: 1.1.1429-1.21.1-snapshot
+	Mod issues URL: https://github.com/ldtteam/minecolonies/issues/new/choose
+	Exception message: java.lang.NullPointerException
+Stacktrace:
+	at java.base/java.util.Objects.requireNonNull(Objects.java:233) ~[?:?] {}
+	at TRANSFORMER/minecolonies@1.1.1429-1.21.1-snapshot/com.minecolonies.api.colony.buildings.registry.BuildingEntry$Builder.createBuildingEntry(BuildingEntry.java:105) ~[minecolonies-1.1.1429-1.21.1-snapshot.jar%23259!/:1.1.1429-1.21.1-snapshot] {re:classloading}
+	at TRANSFORMER/minecolonies@1.1.1429-1.21.1-snapshot/com.minecolonies.apiimp.initializer.ModBuildingsInitializer.lambda$static$1(ModBuildingsInitializer.java:39) ~[minecolonies-1.1.1429-1.21.1-snapshot.jar%23259!/:1.1.1429-1.21.1-snapshot] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.lambda$register$0(DeferredRegister.java:215) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.lambda$register$1(DeferredRegister.java:234) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.lambda$addEntries$2(DeferredRegister.java:375) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.RegisterEvent.register(RegisterEvent.java:48) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.DeferredRegister.addEntries(DeferredRegister.java:375) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:342) ~[bus-8.0.5.jar%2396!/:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModContainer.acceptEvent(ModContainer.java:177) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.md864eac$modernfix$lambda$postWithProgressBar$0$0(GameData.java:1037) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at MC-BOOTSTRAP/fml_loader@4.0.45/net.neoforged.fml.ModList.forEachModInOrder(ModList.java:174) ~[loader-4.0.45.jar%2393!/:4.0] {re:mixin}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.redirect$zne000$modernfix$postWithProgressBar(GameData.java:1033) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.registries.GameData.postRegisterEvents(GameData.java:92) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:mixin,re:classloading,pl:mixin:APP:modernfix-modernfix.mixins.json:core.GameDataMixin from mod modernfix,pl:mixin:APP:modernfix-modernfix.mixins.json:feature.registry_event_progress.GameDataMixin from mod modernfix,pl:mixin:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.internal.CommonModLoader.lambda$begin$0(CommonModLoader.java:54) ~[neoforge-21.1.268-universal.jar%23229!/:?] {re:classloading}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?] {}
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?] {}
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?] {}
+
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Operating System: Linux (amd64) version 7.2.7-1-cachyos
+	Java Version: 21.0.7, Microsoft
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Microsoft
+	Memory: 817819904 bytes (779 MiB) / 1241513984 bytes (1184 MiB) up to 11140071424 bytes (10624 MiB)
+	CPUs: 4
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD A10-6790K APU with Radeon(tm) HD Graphics
+	Identifier: AuthenticAMD Family 21 Model 19 Stepping 1
+	Microarchitecture: Piledriver
+	Frequency (GHz): -0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 4
+	Graphics card #0 name: Ellesmere [Radeon RX 470/480/570/570X/580/580X/590]
+	Graphics card #0 vendor: Advanced Micro Devices, Inc. [AMD/ATI] (0x1002)
+	Graphics card #0 VRAM (MiB): 258.00
+	Graphics card #0 deviceId: 0x67df
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MiB): 23887.63
+	Virtual memory used (MiB): 7006.75
+	Swap memory total (MiB): 15925.00
+	Swap memory used (MiB): 25.89
+	Space in storage for jna.tmpdir (MiB): available: 9469.85, total: 148480.00
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): available: 9469.85, total: 148480.00
+	Space in storage for io.netty.native.workdir (MiB): available: 9469.85, total: 148480.00
+	Space in storage for java.io.tmpdir (MiB): available: 7960.09, total: 7962.64
+	Space in storage for workdir (MiB): available: 9469.85, total: 148480.00
+	JVM Flags: 10 total; -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -Xss1M -XX:+UnlockDiagnosticVMOptions -XX:-UseBASE64Intrinsics -Xmx10616M
+	ModLauncher: 11.0.5+main.901c6ea8
+	ModLauncher launch target: forgeclient
+	ModLauncher services: 
+		sponge-mixin-0.16.4+mixin.0.8.7.jar mixin PLUGINSERVICE 
+		loader-4.0.45.jar slf4jfixer PLUGINSERVICE 
+		loader-4.0.45.jar runtime_enum_extender PLUGINSERVICE 
+		at-modlauncher-10.0.1.jar accesstransformer PLUGINSERVICE 
+		loader-4.0.45.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-11.0.5.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-11.0.5.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		javafml@4.0
+		lowcodefml@4.0
+		minecraft@4.0
+	Mod List: 
+		apollib-1.2.0-neoforge-21.1.jar                   |Apollib                       |apollib                       |1.2.0               |Manifest: NOSIGNATURE
+		bclib-21.0.32.jar                                 |BCLib                         |bclib                         |21.0.32             |Manifest: NOSIGNATURE
+		BetterNether-21.0.33.jar                          |Better Nether                 |betternether                  |21.0.33             |Manifest: NOSIGNATURE
+		carryon-neoforge-1.21.1-2.2.6.13.jar              |Carry On                      |carryon                       |2.2.6               |Manifest: NOSIGNATURE
+		CinematicInteractions-Beta-0.18.6-NeoForge-1.21.1.|Cinematic Interactions        |cinematic                     |0.18.6              |Manifest: NOSIGNATURE
+		cloth-config-15.0.140-neoforge.jar                |Cloth Config v15 API          |cloth_config                  |15.0.140            |Manifest: NOSIGNATURE
+		coffee_delight-1.4.1.jar                          |Coffee Delight                |coffee_delight                |1.4.1               |Manifest: NOSIGNATURE
+		comforts-neoforge-9.0.5%2B1.21.1.jar              |Comforts                      |comforts                      |9.0.5+1.21.1        |Manifest: NOSIGNATURE
+		create-1.21.1-6.0.10.jar                          |Create                        |create                        |6.0.10              |Manifest: NOSIGNATURE
+		cristellib-neoforge-1.21.1-3.1.7.jar              |Cristel Lib                   |cristellib                    |3.1.7               |Manifest: NOSIGNATURE
+		culturaldelights-1.21.1-0.19.8.jar                |Cultural Delights             |culturaldelights              |0.19.8              |Manifest: NOSIGNATURE
+		domum-ornamentum-1.0.237-snapshot-main.jar        |Domum Ornamentum              |domum_ornamentum              |1.0.237-snapshot    |Manifest: NOSIGNATURE
+		dynamiclights-1.21.1.2NF.jar                      |Dynamic Lights                |dynamiclights                 |1.21.1.2NF          |Manifest: NOSIGNATURE
+		entityculling-neoforge-1.12.2-mc1.21.1.jar        |EntityCulling                 |entityculling                 |1.12.2              |Manifest: NOSIGNATURE
+		FallingTree-1.21.1-1.21.1.11.jar                  |FallingTree                   |fallingtree                   |1.21.1.11           |Manifest: NOSIGNATURE
+		FarmersDelight-1.21.1-1.3.4.jar                   |Farmer's Delight              |farmersdelight                |1.3.4               |Manifest: NOSIGNATURE
+		ferritecore-7.0.3-neoforge.jar                    |Ferrite Core                  |ferritecore                   |7.0.3               |Manifest: 41:ce:50:66:d1:a0:05:ce:a1:0e:02:85:9b:46:64:e0:bf:2e:cf:60:30:9a:fe:0c:27:e0:63:66:9a:84:ce:8a
+		flywheel-neoforge-1.21.1-1.0.6.jar                |Flywheel                      |flywheel                      |1.0.6               |Manifest: NOSIGNATURE
+		fabric-api-base-0.4.42+d1308ded19.jar             |Forgified Fabric API Base     |fabric_api_base               |0.4.42+d1308ded19   |Manifest: NOSIGNATURE
+		fabric-block-view-api-v2-1.0.10+9afaaf8c19.jar    |Forgified Fabric BlockView API|fabric_block_view_api_v2      |1.0.10+9afaaf8c19   |Manifest: NOSIGNATURE
+		fabric-renderer-api-v1-3.4.1+9125b6dc19.jar       |Forgified Fabric Renderer API |fabric_renderer_api_v1        |3.4.1+9125b6dc19    |Manifest: NOSIGNATURE
+		fabric-rendering-data-attachment-v1-0.3.48+73761d2|Forgified Fabric Rendering Dat|fabric_rendering_data_attachme|0.3.48+73761d2e19   |Manifest: NOSIGNATURE
+		geckolib-neoforge-1.21.1-4.9.6.jar                |GeckoLib 4                    |geckolib                      |4.9.6               |Manifest: NOSIGNATURE
+		GlitchCore-neoforge-1.21.1-2.1.0.2.jar            |GlitchCore                    |glitchcore                    |2.1.0.2             |Manifest: NOSIGNATURE
+		Incendium_1.21.x_v5.4.4.jar                       |Incendium                     |incendium                     |5.4.3               |Manifest: NOSIGNATURE
+		jei-1.21.1-neoforge-19.76.1.484.jar               |Just Enough Items             |jei                           |19.76.1.484         |Manifest: NOSIGNATURE
+		lithostitched-1.8.1-neoforge-21.1.jar             |Lithostitched                 |lithostitched                 |1.8.1               |Manifest: NOSIGNATURE
+		lukis-grand-capitals-1.1.3.jar                    |Luki's Grand Capitals         |mr_lukis_grandcapitals        |1.1.3               |Manifest: NOSIGNATURE
+		mezz_config-1.21.1-neoforge-0.7.1.jar             |MezzConfig                    |mezz_config                   |0.7.1               |Manifest: NOSIGNATURE
+		minecolonies-1.1.1429-1.21.1-snapshot.jar         |MineColonies                  |minecolonies                  |1.1.1429-1.21.1-snap|Manifest: NOSIGNATURE
+		client-1.21.1-20240808.144430-srg.jar             |Minecraft                     |minecraft                     |1.21.1              |Manifest: a1:d4:5e:04:4f:d3:d6:e0:7b:37:97:cf:77:b0:de:ad:4a:47:ce:8c:96:49:5f:0a:cf:8c:ae:b2:6d:4b:8a:3f
+		modernfix-neoforge-5.28.0-mc1.21.1.jar            |ModernFix                     |modernfix                     |5.28.0+mc1.21.1     |Manifest: NOSIGNATURE
+		MoogsStructureLib-neoforge-1.21.1-4.1.0.jar       |Moog's Structure Lib          |moogs_structures              |4.1.0               |Manifest: NOSIGNATURE
+		MoogsEndStructures-universal-1.21-2.2.0.jar       |MoogsEndStructures            |mes                           |2.2.0               |Manifest: NOSIGNATURE
+		MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar|MoogsMineshaftsReimagined     |mmr                           |1.2.0               |Manifest: NOSIGNATURE
+		MoogsNetherStructures-universal-1.21-3.1.1.jar    |MoogsNetherStructures         |mns                           |3.1.1               |Manifest: NOSIGNATURE
+		MoogsOceanStructures-universal-1.21-1.2.0.jar     |MoogsOceanStructures          |mos                           |1.2.0               |Manifest: NOSIGNATURE
+		MoogsVoyagerStructures-universal-1.21-5.2.0.jar   |MoogsVoyagerStructures        |mvs                           |5.2.0               |Manifest: NOSIGNATURE
+		multipiston-1.2.58-1.21.1.jar                     |Multi-Piston                  |multipiston                   |1.2.58-1.21.1       |Manifest: NOSIGNATURE
+		naturalist-2.0.7-neoforge-1.21.1.jar              |Naturalist                    |naturalist                    |2.0.7               |Manifest: NOSIGNATURE
+		neoforge-21.1.268-universal.jar                   |NeoForge                      |neoforge                      |21.1.268            |Manifest: NOSIGNATURE
+		overgeared-neoforge-1.21.1-1.7.2.1.jar            |Overgeared: A Blacksmith Mod  |overgeared                    |1.21.1-1.7.2.1      |Manifest: NOSIGNATURE
+		ponder-neoforge-1.0.82+mc1.21.1.jar               |Ponder                        |ponder                        |1.0.82+mc1.21.1     |Manifest: NOSIGNATURE
+		reskillable-4.1.6-1.21.1.jar                      |Reskillable                   |reskillable                   |4.1.6-1.21.1        |Manifest: NOSIGNATURE
+		sable-companion-common-1.21.1-1.6.0.jar           |Sable Companion               |sablecompanion                |1.6.0               |Manifest: NOSIGNATURE
+		SereneSeasons-neoforge-1.21.1-10.1.0.3.jar        |Serene Seasons                |sereneseasons                 |10.1.0.3            |Manifest: NOSIGNATURE
+		net.caffeinemc.sodium-neoforge-0.8.14+mc1.21.1-mod|Sodium                        |sodium                        |0.8.14+mc1.21.1     |Manifest: NOSIGNATURE
+		sophisticatedbackpacks-1.21.1-3.26.25.2272.jar    |Sophisticated Backpacks       |sophisticatedbackpacks        |3.26.25             |Manifest: NOSIGNATURE
+		sophisticatedcore-1.21.1-1.5.46.2518.jar          |Sophisticated Core            |sophisticatedcore             |1.5.46              |Manifest: NOSIGNATURE
+		spectrelib-neoforge-0.17.2+1.21.jar               |SpectreLib                    |spectrelib                    |0.17.2+1.21         |Manifest: NOSIGNATURE
+		Structory_1.21.x_v1.3.14.jar                      |Structory                     |structory                     |1.3.14              |Manifest: NOSIGNATURE
+		structurize-1.0.840-1.21.1.jar                    |Structurize                   |structurize                   |1.0.840-1.21.1      |Manifest: NOSIGNATURE
+		Terralith_1.21.x_v2.6.2.jar                       |Terralith                     |terralith                     |2.6.2               |Manifest: NOSIGNATURE
+		tough_beginnings-1.9.4-neoforge-1.21.1.jar        |Tough Beginnings              |tough_beginnings              |1.9.4               |Manifest: NOSIGNATURE
+		t_and_t-fabric-neoforge-1.13.11.jar               |Towns and Towers              |t_and_t                       |1.13.11             |Manifest: NOSIGNATURE
+		towntalk-1.2.0.jar                                |Towntalk                      |towntalk                      |1.2.0               |Manifest: NOSIGNATURE
+		TRansition-1.0.28-1.21.1-neoforge-SNAPSHOT.jar    |TRansition                    |transition                    |1.0.28              |Manifest: NOSIGNATURE
+		TRender-1.0.17-1.21.1-neoforge-SNAPSHOT.jar       |TRender                       |trender                       |1.0.17              |Manifest: NOSIGNATURE
+		blockui-1.0.212-1.21.1-snapshot.jar               |UI Library Mod                |blockui                       |1.0.212-1.21.1-snaps|Manifest: NOSIGNATURE
+		worldweaver-21.0.35.jar                           |WorldWeaver                   |wover                         |21.0.35             |Manifest: NOSIGNATURE
+		wunderlib-21.0.11.jar                             |WunderLib                     |wunderlib                     |21.0.11             |Manifest: NOSIGNATURE
+		xaerominimap-neoforge-1.21.1-26.6.0.jar           |Xaero's Minimap               |xaerominimap                  |26.6.0              |Manifest: NOSIGNATURE
+		xaerolib-neoforge-1.21.1-1.7.3.jar                |XaeroLib                      |xaerolib                      |1.7.3               |Manifest: NOSIGNATURE
+		YungsApi-1.21.1-NeoForge-5.1.9.jar                |YUNG's API                    |yungsapi                      |1.21.1-NeoForge-5.1.|Manifest: NOSIGNATURE
+		YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.|YUNG's Better Nether Fortresse|betterfortresses              |1.21.1-NeoForge-3.1.|Manifest: NOSIGNATURE
+	Crash Report UUID: b8cedd0a-c5eb-46d4-99c5-2929a7955217
+	FML: 4.0.45
+	NeoForge: 21.1.268
+	Flywheel Backend: flywheel:off

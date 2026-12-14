@@ -1,0 +1,12 @@
+/disaster summon storms tornado ef5
+/disaster stop
+/disaster summon earth earthquake
+/disaster summon fire wildfire
+/disaster stop
+/disaster summon space meteor
+/disaster summon earth volcanoi
+/disaster summon earth volcano i
+/disaster summon earth volcano plinian
+/disaster summon earth volcano strombolian ~ ~ ~
+/disaster summon earth volcano
+/disaster summon space meteor
