@@ -5366,6 +5366,693 @@
           "parser": false,
           "notExists": false,
           "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1790227,
+          "name": "Diegesis",
+          "author": "Pocky",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/diegesis",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            }
+          ],
+          "picture": 1609860,
+          "pictures": [],
+          "lanName": "diegesis",
+          "version": {
+            "id": 10211541,
+            "name": "Diegesis 1.0.0-beta.24+1.21.1 (NeoForge)",
+            "updateDate": 1796971909000,
+            "type": "beta",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "80caec5009329b42cb938e66efe20660e872ed02",
+              "size": 1924004,
+              "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.24.jar",
+              "url": "/mods/1790227/10211541/diegesis-neoforge-1.21.1-1.0.0-beta.24.jar"
+            },
+            "installed": 107,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1796072400000,
+          "update": 1796072400000,
+          "downloadALL": 29066,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1790221,
+          "name": "Hands-On Delight",
+          "author": "Pocky",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/hands-on-delight",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 24,
+              "name": "mc_food",
+              "shortName": "food",
+              "nesting": 0
+            }
+          ],
+          "picture": 1610944,
+          "pictures": [],
+          "lanName": "hands-on-delight",
+          "version": {
+            "id": 10237434,
+            "name": "Hands-On Delight 1.10.0+1.21.1 (NeoForge)",
+            "updateDate": 1797047285000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "7dc819842d54accc46e2d50a3a14c987bf1cded4",
+              "size": 2200304,
+              "path": "mods/handson_delight-neoforge-1.21.1-1.10.0.jar",
+              "url": "/mods/1790221/10237434/handson_delight-neoforge-1.21.1-1.10.0.jar"
+            },
+            "installed": 0,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 4,
+              "name": "Just Enough Items (JEI)",
+              "gameEntityId": 238222,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 3783,
+              "name": "EMI",
+              "gameEntityId": 580555,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 23227,
+              "name": "Diegesis",
+              "gameEntityId": 1790227,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 2,
+              "name": "Fabric API",
+              "gameEntityId": 306612,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 6462,
+              "name": "Farmer's Delight Refabricated",
+              "gameEntityId": 993166,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 632,
+              "name": "Roughly Enough Items FabricForgeNeoForge (REI)",
+              "gameEntityId": 310111,
+              "dependencyType": "optional",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1795899600000,
+          "update": 1795899600000,
+          "downloadALL": 27024,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1845118,
+          "name": "Hands-On Fishing",
+          "author": "Pocky",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/hands-on-fishing",
+          "favorite": false,
+          "categories": [],
+          "picture": 1652179,
+          "pictures": [],
+          "lanName": "hands-on-fishing",
+          "version": {
+            "id": 10297321,
+            "name": "Hands-On Fishing 1.1.6+1.21.1 (NeoForge)",
+            "updateDate": 1797227703000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "729e3b25cb1b987a9f5b53fdead3d1cfd9c982b9",
+              "size": 1360908,
+              "path": "mods/handson_fishing-neoforge-1.21.1-1.1.6.jar",
+              "url": "/mods/1845118/10297321/handson_fishing-neoforge-1.21.1-1.1.6.jar"
+            },
+            "installed": 0,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 1,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1796505303000,
+          "update": 1796505303000,
+          "downloadALL": 248,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1809623,
+          "name": "Hands-On Vanilla",
+          "author": "Pocky",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            }
+          ],
+          "picture": 1630283,
+          "pictures": [],
+          "lanName": "hands-on-vanilla",
+          "version": {
+            "id": 10180120,
+            "name": "Hands-On Vanilla 1.2.9+1.21.1 (NeoForge)",
+            "updateDate": 1796864465000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "729fd7a1008e4269cdfbb1008dee5553699f52ed",
+              "size": 696187,
+              "path": "mods/handson_vanilla-neoforge-1.21.1-1.2.9.jar",
+              "url": "/mods/1809623/10180120/handson_vanilla-neoforge-1.21.1-1.2.9.jar"
+            },
+            "installed": 88,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 1,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 4,
+              "name": "Just Enough Items (JEI)",
+              "gameEntityId": 238222,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 3783,
+              "name": "EMI",
+              "gameEntityId": 580555,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 23227,
+              "name": "Diegesis",
+              "gameEntityId": 1790227,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 2,
+              "name": "Fabric API",
+              "gameEntityId": 306612,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1795381200000,
+          "update": 1795381200000,
+          "downloadALL": 3007,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1827173,
+          "name": "Hands-On Let's Do",
+          "author": "Pocky",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 24,
+              "name": "mc_food",
+              "shortName": "food",
+              "nesting": 0
+            }
+          ],
+          "picture": 1640249,
+          "pictures": [],
+          "lanName": "hands-on-lets-do",
+          "version": {
+            "id": 10180108,
+            "name": "Hands-On Let's Do 1.3.3+1.21.1 (NeoForge)",
+            "updateDate": 1796864404000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "e6941386896640278bc2343db8d414d7742e881b",
+              "size": 1298629,
+              "path": "mods/handson_letsdo-neoforge-1.21.1-1.3.3.jar",
+              "url": "/mods/1827173/10180108/handson_letsdo-neoforge-1.21.1-1.3.3.jar"
+            },
+            "installed": 64,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 1,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 7673,
+              "name": "[Let's Do] Candlelight - Farm&Charm compat",
+              "gameEntityId": 1038117,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 23227,
+              "name": "Diegesis",
+              "gameEntityId": 1790227,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 4737,
+              "name": "[Let's Do] Vinery",
+              "gameEntityId": 704465,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 2,
+              "name": "Fabric API",
+              "gameEntityId": 306612,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 11674,
+              "name": "[Let's Do] HerbalBrews",
+              "gameEntityId": 951221,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 7674,
+              "name": "[Let's Do] Farm & Charm",
+              "gameEntityId": 1038103,
+              "dependencyType": "optional",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1795899600000,
+          "update": 1795899600000,
+          "downloadALL": 1001,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 419699,
+          "name": "Architectury API",
+          "author": "shedaniel",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/architectury-api",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 7,
+              "name": "library_api",
+              "shortName": "api",
+              "nesting": 0
+            }
+          ],
+          "picture": 787812,
+          "pictures": [],
+          "lanName": "architectury-forge",
+          "version": {
+            "id": 9608861,
+            "name": "architectury-13.0.12-neoforge",
+            "updateDate": 1794655839000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+              "size": 584731,
+              "path": "mods/architectury-13.0.12-neoforge.jar",
+              "url": "/mods/419699/9608861/architectury-13.0.12-neoforge.jar"
+            },
+            "installed": 27617,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 78,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 73,
+            "name": "26.4"
+          },
+          "updated": 1795467600000,
+          "update": 1795467600000,
+          "downloadALL": 12763875,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 704465,
+          "name": "[Let's Do] Vinery",
+          "author": "satisfyl",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 23,
+              "name": "world_ores_resources",
+              "shortName": "ores",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 83,
+              "name": "storage",
+              "shortName": "storage",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            },
+            {
+              "id": 24,
+              "name": "mc_food",
+              "shortName": "food",
+              "nesting": 0
+            }
+          ],
+          "picture": 1352904,
+          "pictures": [
+            379110,
+            379113,
+            379106,
+            379107,
+            379109,
+            452640,
+            379108,
+            379112,
+            379105,
+            379111
+          ],
+          "lanName": "lets-do-vinery",
+          "version": {
+            "id": 9203990,
+            "name": "letsdo-vinery-neoforge-1.5.6",
+            "updateDate": 1792127347000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "2e2866ba9abdfff57509b291b76567054e1d5065",
+              "size": 2570708,
+              "path": "mods/letsdo-vinery-neoforge-1.5.6.jar",
+              "url": "/mods/704465/9203990/letsdo-vinery-neoforge-1.5.6.jar"
+            },
+            "installed": 3357,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 3,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 422,
+              "name": "Architectury API",
+              "gameEntityId": 419699,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1769547600000,
+          "update": 1769547600000,
+          "downloadALL": 254390,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 853794,
+          "name": "Dungeons and Taverns",
+          "author": "Nova_Wostra Nova_Wostra",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/dungeon-and-taverns",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 835706,
+          "pictures": [],
+          "lanName": "dungeon-and-taverns",
+          "version": {
+            "id": 5768823,
+            "name": "dungeons-and-taverns-v4.4.4 [NeoForge]",
+            "updateDate": 1727641183000,
+            "type": "beta",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              }
+            ],
+            "metadata": {
+              "sha1": "249a5bdd0e8622b8a11f88758e6f5fd5fda036a3",
+              "size": 24859622,
+              "path": "mods/dungeons-and-taverns-v4.4.4 [NeoForge].jar",
+              "url": "/mods/853794/5768823/dungeons-and-taverns-v4.4.4%20%5BNeoForge%5D.jar"
+            },
+            "installed": 50488,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1789592400000,
+          "update": 1789592400000,
+          "downloadALL": 1205479,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
         }
       ],
       "resourcePacks": [
