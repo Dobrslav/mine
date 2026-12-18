@@ -5344,7 +5344,7 @@
           "totalComments": 0
         },
         {
-          "stateGameElement": "active",
+          "stateGameElement": "no_active",
           "id": -11655066625498,
           "name": "disasterpiece-neoforge-1.21.1-1.1.5",
           "favorite": false,
@@ -6053,11 +6053,758 @@
           "notExists": false,
           "totalComments": 0,
           "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": -2277649612069,
+          "name": "cinematicchests-0.1.5",
+          "favorite": false,
+          "version": {
+            "id": -2277651738908,
+            "name": "1.0",
+            "metadata": {
+              "sha1": "918c17d00ac18852cadd8133cc8851fa7b632147",
+              "size": 126762,
+              "path": "mods/cinematicchests-0.1.5.jar",
+              "url": "mods/cinematicchests-0.1.5.jar"
+            },
+            "available": false,
+            "remove": false
+          },
+          "userInstall": true,
+          "populateStatus": false,
+          "available": false,
+          "parser": false,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1700787,
+          "name": "Thirst Was Taken 2",
+          "author": "Nighterezi",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/thirst-was-taken-2",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 22,
+              "name": "mc_miscellaneous",
+              "shortName": "mixed",
+              "nesting": 0
+            }
+          ],
+          "picture": 1554309,
+          "pictures": [],
+          "lanName": "thirst-was-taken-2",
+          "version": {
+            "id": 9696469,
+            "name": "Thirst Was Taken 2 1.12.0+1.21.1-neoforge",
+            "updateDate": 1795071422000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "7fae3ca48b36a9cf988992684c26909ab1d65216",
+              "size": 969946,
+              "path": "mods/ThirstWasTaken2-1.12.0-1.21.1-neoforge.jar",
+              "url": "/mods/1700787/9696469/ThirstWasTaken2-1.12.0-1.21.1-neoforge.jar"
+            },
+            "installed": 99,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 1,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 779,
+              "name": "Serene Seasons",
+              "gameEntityId": 291874,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 859,
+              "name": "Jade 🔍",
+              "gameEntityId": 324717,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 1413,
+              "name": "AppleSkin",
+              "gameEntityId": 248787,
+              "dependencyType": "optional",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1792530000000,
+          "update": 1792530000000,
+          "downloadALL": 1345,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 998916,
+          "name": "Burnt + Additions",
+          "author": "pxlbnk pxlbnk",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/burnt",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 23,
+              "name": "world_ores_resources",
+              "shortName": "ores",
+              "nesting": 0
+            },
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 13,
+              "name": "world_mobs",
+              "shortName": "mobs",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            },
+            {
+              "id": 29,
+              "name": "world_gen",
+              "shortName": "world",
+              "nesting": 0
+            }
+          ],
+          "picture": 802565,
+          "pictures": [
+            916787,
+            916789,
+            916792,
+            916788,
+            916790,
+            916794,
+            747990,
+            916793,
+            916791
+          ],
+          "lanName": "burnt",
+          "version": {
+            "id": 9775791,
+            "name": "burnt-1.10.5.4-neoforge-1.21.1",
+            "updateDate": 1795450728000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "864f8ec36b6506526113d1b54bed272d6a11ee5a",
+              "size": 9652725,
+              "path": "mods/burnt-1.10.5.4-neoforge-1.21.1.jar",
+              "url": "/mods/998916/9775791/burnt-1.10.5.4-neoforge-1.21.1.jar"
+            },
+            "installed": 399,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 332,
+              "name": "Cloth Config API (FabricForgeNeoForge)",
+              "gameEntityId": 348521,
+              "dependencyType": "required",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 169,
+              "name": "GeckoLib",
+              "gameEntityId": 388172,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1789506000000,
+          "update": 1789506000000,
+          "downloadALL": 60082,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 506194,
+          "name": "Cold Sweat",
+          "author": "imikul",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/cold-sweat",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 55,
+              "name": "adventure_and_rpg",
+              "shortName": "roleplay",
+              "nesting": 0
+            },
+            {
+              "id": 4,
+              "name": "armor_weapons_tools",
+              "shortName": "military",
+              "nesting": 0
+            }
+          ],
+          "picture": 947401,
+          "pictures": [
+            555147,
+            555146,
+            555143,
+            555141,
+            555145,
+            555138,
+            555139,
+            555140,
+            555142,
+            555144
+          ],
+          "lanName": "cold-sweat",
+          "version": {
+            "id": 9391557,
+            "name": "2.4.5",
+            "updateDate": 1793506242000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "4e598de6bb2d792ac3855bee445081c9456b613b",
+              "size": 2749625,
+              "path": "mods/ColdSweat-2.4.5.jar",
+              "url": "/mods/506194/9391557/ColdSweat-2.4.5.jar"
+            },
+            "installed": 2240,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 3,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 5376,
+              "name": "Terralith",
+              "gameEntityId": 513688,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 5222,
+              "name": "Ad Astra",
+              "gameEntityId": 635042,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 6158,
+              "name": "William Wythers' Expanded Ecosphere",
+              "gameEntityId": 490686,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 1054,
+              "name": "KubeJS",
+              "gameEntityId": 238086,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 7133,
+              "name": "Curios API Continuation",
+              "gameEntityId": 1037991,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 4,
+              "name": "Just Enough Items (JEI)",
+              "gameEntityId": 238222,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 5686,
+              "name": "Iron's Spells 'n Spellbooks",
+              "gameEntityId": 855414,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 7862,
+              "name": "Oh The Biomes We've Gone",
+              "gameEntityId": 1070751,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 5340,
+              "name": "Thirst Was Taken",
+              "gameEntityId": 679270,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 5880,
+              "name": "Primal Winter",
+              "gameEntityId": 393321,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 29,
+              "name": "Biomes O' Plenty",
+              "gameEntityId": 220318,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 157,
+              "name": "Tough As Nails",
+              "gameEntityId": 246391,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 1275,
+              "name": "Create",
+              "gameEntityId": 328085,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 5894,
+              "name": "Weather, Storms & Tornadoes",
+              "gameEntityId": 237746,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 5100,
+              "name": "Vanilla Backport",
+              "gameEntityId": 417430,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 2490,
+              "name": "Environmental",
+              "gameEntityId": 388992,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 779,
+              "name": "Serene Seasons",
+              "gameEntityId": 291874,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 5450,
+              "name": "Better Weather - Seasons, Blizzards, and more!",
+              "gameEntityId": 400714,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 12028,
+              "name": "William Wythers' Overhauled Overworld",
+              "gameEntityId": 921022,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 5475,
+              "name": "Regions Unexplored",
+              "gameEntityId": 659110,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 12029,
+              "name": "Spoiled",
+              "gameEntityId": 364918,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 472,
+              "name": "Curios API",
+              "gameEntityId": 309927,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 854,
+              "name": "Oh The Biomes You'll Go",
+              "gameEntityId": 247560,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 956,
+              "name": "Just Enough Effect Descriptions (JEED)",
+              "gameEntityId": 532286,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 2007,
+              "name": "Atmospheric",
+              "gameEntityId": 362393,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 7601,
+              "name": "Valkyrien Skies (ForgeFabric)",
+              "gameEntityId": 258371,
+              "dependencyType": "optional",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 53,
+            "name": "1.21.1"
+          },
+          "updated": 1789246800000,
+          "update": 1789246800000,
+          "downloadALL": 278149,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1664444,
+          "name": "SmoothPlayerAnimations",
+          "author": "HuaXiaoSheng",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/smoothplayeranimations",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 22,
+              "name": "mc_miscellaneous",
+              "shortName": "mixed",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            }
+          ],
+          "picture": 1528648,
+          "pictures": [],
+          "lanName": "smoothplayeranimations",
+          "version": {
+            "id": 9537158,
+            "name": "_Neoforge_1.21.1_2.1.0",
+            "updateDate": 1794288181000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "ea38af588aca67648da83a9fc621cd05866689d2",
+              "size": 768518,
+              "path": "mods/SmoothPlayerAnimations_Neoforge_1.21.1_2.1.0.jar",
+              "url": "/mods/1664444/9537158/SmoothPlayerAnimations_Neoforge_1.21.1_2.1.0.jar"
+            },
+            "installed": 371,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 1,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1787864400000,
+          "update": 1787864400000,
+          "downloadALL": 7884,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 433760,
+          "name": "Not Enough Animations",
+          "author": "tr7zw",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/not-enough-animations",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 6,
+              "name": "map_information",
+              "shortName": "maps",
+              "nesting": 0
+            },
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            }
+          ],
+          "picture": 821158,
+          "pictures": [],
+          "lanName": "not-enough-animations",
+          "version": {
+            "id": 10158121,
+            "name": "1.12.8-1.21.1 - NeoForge",
+            "updateDate": 1796803878000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428",
+              "size": 1870785,
+              "path": "mods/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+              "url": "/mods/433760/10158121/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar"
+            },
+            "installed": 440,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 5,
+          "downloadMonth": 162,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 73,
+            "name": "26.4"
+          },
+          "updated": 1789765200000,
+          "update": 1789765200000,
+          "downloadALL": 2530614,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 1757481,
+          "name": "Weather Glass",
+          "author": "duffopuffo",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/weather-glass",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 3,
+              "name": "cosmetic",
+              "shortName": "cosmetic",
+              "nesting": 0
+            }
+          ],
+          "picture": 1605076,
+          "pictures": [
+            1605087,
+            1605078,
+            1605084,
+            1605079,
+            1605077,
+            1605092,
+            1605091,
+            1605086,
+            1605081,
+            1605088,
+            1605082,
+            1605093,
+            1605083,
+            1605085,
+            1605080,
+            1605089,
+            1605090
+          ],
+          "lanName": "weather-glass",
+          "version": {
+            "id": 9613334,
+            "name": "weatherglass-0.6.2-1.21.1-neoforge",
+            "updateDate": 1794673305000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 53,
+                "name": "1.21.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "3d62931b46a993bfdb58f99e3de1f11530dc5bc4",
+              "size": 616874,
+              "path": "mods/weatherglass-0.6.2-1.21.1-neoforge.jar",
+              "url": "/mods/1757481/9613334/weatherglass-0.6.2-1.21.1-neoforge.jar"
+            },
+            "installed": 3650,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 5,
+                "name": "neoForge"
+              }
+            ]
+          },
+          "popularity": 2,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 5719,
+              "name": "Particle Rain",
+              "gameEntityId": 421897,
+              "dependencyType": "optional",
+              "available": false
+            },
+            {
+              "gameType": "mod",
+              "id": 2,
+              "name": "Fabric API",
+              "gameEntityId": 306612,
+              "dependencyType": "required",
+              "available": false
+            }
+          ],
+          "lastGameVersion": {
+            "id": 72,
+            "name": "26.3"
+          },
+          "updated": 1794603600000,
+          "update": 1794603600000,
+          "downloadALL": 26380,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
         }
       ],
       "resourcePacks": [
         {
-          "stateGameElement": "active",
+          "stateGameElement": "no_active",
           "id": 453763,
           "name": "Fresh Animations",
           "author": "freshlx_official",
@@ -6227,327 +6974,6 @@
           "notExists": false,
           "totalComments": 0,
           "adult": false
-        },
-        {
-          "stateGameElement": "active",
-          "id": 1341782,
-          "name": "Glowing Ores Plus",
-          "author": "d_de_diego_d",
-          "linkProject": "https://www.curseforge.com/minecraft/texture-packs/glowing-ores-plus",
-          "favorite": false,
-          "categories": [
-            {
-              "id": 22,
-              "name": "mc_miscellaneous",
-              "shortName": "mixed",
-              "nesting": 0
-            },
-            {
-              "id": 47,
-              "name": "animated",
-              "shortName": "animated",
-              "nesting": 0
-            },
-            {
-              "id": 50,
-              "name": "modern",
-              "shortName": "modern",
-              "nesting": 0
-            },
-            {
-              "id": 41,
-              "name": "sixteen_x",
-              "shortName": "16x",
-              "nesting": 0
-            }
-          ],
-          "picture": 1215295,
-          "pictures": [
-            1215330,
-            1215333,
-            1215332,
-            1216509,
-            1215331
-          ],
-          "lanName": "glowing-ores-plus",
-          "version": {
-            "id": 9434777,
-            "name": "Glowing-Ores-Plus-v20.0.0",
-            "updateDate": 1793806372000,
-            "type": "release",
-            "gameVersionsDTO": [
-              {
-                "id": 72,
-                "name": "26.3"
-              },
-              {
-                "id": 70,
-                "name": "26.2"
-              },
-              {
-                "id": 69,
-                "name": "26.1.2"
-              },
-              {
-                "id": 68,
-                "name": "26.1.1"
-              },
-              {
-                "id": 67,
-                "name": "26.1"
-              },
-              {
-                "id": 66,
-                "name": "1.21.11"
-              },
-              {
-                "id": 65,
-                "name": "1.21.10"
-              },
-              {
-                "id": 64,
-                "name": "1.21.9"
-              },
-              {
-                "id": 63,
-                "name": "1.21.8"
-              },
-              {
-                "id": 62,
-                "name": "1.21.7"
-              },
-              {
-                "id": 61,
-                "name": "1.21.6"
-              },
-              {
-                "id": 59,
-                "name": "1.21.5"
-              },
-              {
-                "id": 57,
-                "name": "1.21.4"
-              },
-              {
-                "id": 55,
-                "name": "1.21.3"
-              },
-              {
-                "id": 54,
-                "name": "1.21.2"
-              },
-              {
-                "id": 53,
-                "name": "1.21.1"
-              },
-              {
-                "id": 52,
-                "name": "1.21"
-              },
-              {
-                "id": 51,
-                "name": "1.20.6"
-              },
-              {
-                "id": 50,
-                "name": "1.20.5"
-              },
-              {
-                "id": 49,
-                "name": "1.20.4"
-              },
-              {
-                "id": 48,
-                "name": "1.20.3"
-              },
-              {
-                "id": 47,
-                "name": "1.20.2"
-              },
-              {
-                "id": 46,
-                "name": "1.20.1"
-              },
-              {
-                "id": 45,
-                "name": "1.20"
-              },
-              {
-                "id": 44,
-                "name": "1.19.4"
-              },
-              {
-                "id": 43,
-                "name": "1.19.3"
-              },
-              {
-                "id": 38,
-                "name": "1.19.2"
-              },
-              {
-                "id": 37,
-                "name": "1.19.1"
-              },
-              {
-                "id": 36,
-                "name": "1.19"
-              },
-              {
-                "id": 35,
-                "name": "1.18.2"
-              },
-              {
-                "id": 34,
-                "name": "1.18.1"
-              },
-              {
-                "id": 33,
-                "name": "1.18"
-              },
-              {
-                "id": 32,
-                "name": "1.17.1"
-              },
-              {
-                "id": 39,
-                "name": "1.17"
-              },
-              {
-                "id": 31,
-                "name": "1.16.5"
-              },
-              {
-                "id": 30,
-                "name": "1.16.4"
-              },
-              {
-                "id": 29,
-                "name": "1.16.3"
-              },
-              {
-                "id": 28,
-                "name": "1.16.2"
-              },
-              {
-                "id": 27,
-                "name": "1.16.1"
-              },
-              {
-                "id": 40,
-                "name": "1.16"
-              },
-              {
-                "id": 26,
-                "name": "1.15.2"
-              },
-              {
-                "id": 25,
-                "name": "1.15.1"
-              },
-              {
-                "id": 24,
-                "name": "1.15"
-              },
-              {
-                "id": 23,
-                "name": "1.14.4"
-              },
-              {
-                "id": 22,
-                "name": "1.14.3"
-              },
-              {
-                "id": 21,
-                "name": "1.14.2"
-              },
-              {
-                "id": 42,
-                "name": "1.14.1"
-              },
-              {
-                "id": 41,
-                "name": "1.14"
-              },
-              {
-                "id": 19,
-                "name": "1.13.2"
-              },
-              {
-                "id": 1,
-                "name": "1.12.2"
-              },
-              {
-                "id": 2,
-                "name": "1.12.1"
-              },
-              {
-                "id": 3,
-                "name": "1.12"
-              },
-              {
-                "id": 4,
-                "name": "1.11.2"
-              },
-              {
-                "id": 5,
-                "name": "1.11"
-              },
-              {
-                "id": 6,
-                "name": "1.10.2"
-              },
-              {
-                "id": 20,
-                "name": "1.10"
-              },
-              {
-                "id": 7,
-                "name": "1.9.4"
-              },
-              {
-                "id": 8,
-                "name": "1.9"
-              },
-              {
-                "id": 9,
-                "name": "1.8.9"
-              },
-              {
-                "id": 10,
-                "name": "1.8.8"
-              },
-              {
-                "id": 11,
-                "name": "1.8"
-              }
-            ],
-            "metadata": {
-              "sha1": "b9f70ec4c8e0d49c7e241598e33bdabaf306aea6",
-              "size": 677349,
-              "path": "resourcepacks/Glowing-Ores-Plus-v20.0.0.zip",
-              "url": "/resourcepacks/1341782/9434777/Glowing-Ores-Plus-v20.0.0.zip"
-            },
-            "installed": 94183,
-            "available": false,
-            "remove": false,
-            "minecraftVersionTypes": []
-          },
-          "popularity": 5,
-          "downloadMonth": 0,
-          "userInstall": false,
-          "populateStatus": false,
-          "dependencies": [],
-          "lastGameVersion": {
-            "id": 72,
-            "name": "26.3"
-          },
-          "updated": 1793739600000,
-          "update": 1793739600000,
-          "downloadALL": 2388672,
-          "available": true,
-          "parser": true,
-          "notExists": false,
-          "totalComments": 0
         },
         {
           "stateGameElement": "active",
@@ -6751,7 +7177,7 @@
           "totalComments": 0
         },
         {
-          "stateGameElement": "active",
+          "stateGameElement": "no_active",
           "id": 1346132,
           "name": "Fresh Animations Details",
           "author": "FreshLX",
@@ -6938,6 +7364,182 @@
           "parser": true,
           "notExists": false,
           "totalComments": 0
+        },
+        {
+          "stateGameElement": "no_active",
+          "id": 1346116,
+          "name": "Fresh Animations Spiders",
+          "author": "FreshLX",
+          "linkProject": "https://www.curseforge.com/minecraft/texture-packs/fresh-animations-spiders",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 22,
+              "name": "mc_miscellaneous",
+              "shortName": "mixed",
+              "nesting": 0
+            },
+            {
+              "id": 47,
+              "name": "animated",
+              "shortName": "animated",
+              "nesting": 0
+            },
+            {
+              "id": 50,
+              "name": "modern",
+              "shortName": "modern",
+              "nesting": 0
+            },
+            {
+              "id": 41,
+              "name": "sixteen_x",
+              "shortName": "16x",
+              "nesting": 0
+            }
+          ],
+          "picture": 1226266,
+          "pictures": [
+            1226292,
+            1226291,
+            1226294,
+            1226296,
+            1226290,
+            1226293,
+            1226297,
+            1226295
+          ],
+          "lanName": "fresh-animations-spiders",
+          "version": {
+            "id": 9389428,
+            "name": "FA-Spiders-v2.3.1",
+            "updateDate": 1793486889000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 73,
+                "name": "26.4"
+              },
+              {
+                "id": 72,
+                "name": "26.3"
+              },
+              {
+                "id": 70,
+                "name": "26.2"
+              },
+              {
+                "id": 69,
+                "name": "26.1.2"
+              },
+              {
+                "id": 68,
+                "name": "26.1.1"
+              },
+              {
+                "id": 67,
+                "name": "26.1"
+              },
+              {
+                "id": 66,
+                "name": "1.21.11"
+              },
+              {
+                "id": 65,
+                "name": "1.21.10"
+              },
+              {
+                "id": 64,
+                "name": "1.21.9"
+              },
+              {
+                "id": 63,
+                "name": "1.21.8"
+              },
+              {
+                "id": 62,
+                "name": "1.21.7"
+              },
+              {
+                "id": 61,
+                "name": "1.21.6"
+              },
+              {
+                "id": 59,
+                "name": "1.21.5"
+              },
+              {
+                "id": 57,
+                "name": "1.21.4"
+              },
+              {
+                "id": 55,
+                "name": "1.21.3"
+              },
+              {
+                "id": 54,
+                "name": "1.21.2"
+              },
+              {
+                "id": 53,
+                "name": "1.21.1"
+              },
+              {
+                "id": 52,
+                "name": "1.21"
+              },
+              {
+                "id": 51,
+                "name": "1.20.6"
+              },
+              {
+                "id": 50,
+                "name": "1.20.5"
+              },
+              {
+                "id": 49,
+                "name": "1.20.4"
+              },
+              {
+                "id": 48,
+                "name": "1.20.3"
+              },
+              {
+                "id": 47,
+                "name": "1.20.2"
+              },
+              {
+                "id": 46,
+                "name": "1.20.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "f33ea27a894d15d166c67e07962256361ffd86f2",
+              "size": 78155,
+              "path": "resourcepacks/FA-Spiders-v2.3.1.zip",
+              "url": "/resourcepacks/1346116/9389428/FA-Spiders-v2.3.1.zip"
+            },
+            "installed": 35709,
+            "available": false,
+            "remove": false,
+            "minecraftVersionTypes": []
+          },
+          "popularity": 5,
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 73,
+            "name": "26.4"
+          },
+          "updated": 1793394000000,
+          "update": 1793394000000,
+          "downloadALL": 509646,
+          "available": true,
+          "parser": true,
+          "notExists": false,
+          "totalComments": 0
         }
       ],
       "maps": [],
@@ -7098,7 +7700,7 @@
           "adult": false
         },
         {
-          "stateGameElement": "active",
+          "stateGameElement": "no_active",
           "id": 678384,
           "name": "Solas Shader",
           "author": "septonious",

@@ -10,3 +10,6 @@
 /disaster summon earth volcano strombolian ~ ~ ~
 /disaster summon earth volcano
 /disaster summon space meteor
+/disaster
+/disaster undo
+/disaster stop

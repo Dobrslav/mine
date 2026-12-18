@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:[]
+resourcePacks:["vanilla","mod_resources","mod/towntalk:respack","file/AmbientSound6_R16.zip","naturalist:custom_spawn_eggs","mod/culturaldelights:resourcepacks/pastry_sheet","mod/culturaldelights:resourcepacks/apple_juice","mod/culturaldelights:resourcepacks/retextured_stove","vinery:bushy_leaves"]
 incompatibleResourcePacks:[]
 lastServer:Atmolamp.aternos.me:47341
 lang:ru_ru

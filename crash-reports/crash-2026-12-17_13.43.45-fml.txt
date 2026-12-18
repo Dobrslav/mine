@@ -1,0 +1,71 @@
+---- Minecraft Crash Report ----
+// You're mean.
+
+Time: 2026-12-17 13:43:45
+Description: Mod loading failures have occurred; consult the issue messages for more details
+
+net.neoforged.neoforge.logging.CrashReportExtender$ModLoadingCrashException: Mod loading has failed
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Mod loading issue for: cinematicchests --
+Details:
+	Mod file: /home/dobroslav/.minecraft/versions/Atmolamp/mods/cinematicchests-0.1.5.jar
+	Failure message: Mod cinematicchests requires cinematic 0.18.30 or above, and below 0.19
+		Currently, cinematic is 0.18.6
+		
+	Mod version: 0.1.5
+	Mod issues URL: <No issues URL found>
+	Exception message: <No associated exception found>
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Operating System: Linux (amd64) version 7.2.7-1-cachyos
+	Java Version: 21.0.7, Microsoft
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Microsoft
+	Memory: 2342891696 bytes (2234 MiB) / 2852126720 bytes (2720 MiB) up to 11140071424 bytes (10624 MiB)
+	CPUs: 4
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD A10-6790K APU with Radeon(tm) HD Graphics
+	Identifier: AuthenticAMD Family 21 Model 19 Stepping 1
+	Microarchitecture: Piledriver
+	Frequency (GHz): -0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 4
+	Graphics card #0 name: Ellesmere [Radeon RX 470/480/570/570X/580/580X/590]
+	Graphics card #0 vendor: Advanced Micro Devices, Inc. [AMD/ATI] (0x1002)
+	Graphics card #0 VRAM (MiB): 258.00
+	Graphics card #0 deviceId: 0x67df
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MiB): 23887.63
+	Virtual memory used (MiB): 7857.46
+	Swap memory total (MiB): 15925.00
+	Swap memory used (MiB): 628.72
+	Space in storage for jna.tmpdir (MiB): available: 3008.13, total: 148480.00
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): available: 3008.13, total: 148480.00
+	Space in storage for io.netty.native.workdir (MiB): available: 3008.13, total: 148480.00
+	Space in storage for java.io.tmpdir (MiB): available: 7960.21, total: 7962.64
+	Space in storage for workdir (MiB): available: 3008.13, total: 148480.00
+	JVM Flags: 10 total; -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -Xss1M -XX:+UnlockDiagnosticVMOptions -XX:-UseBASE64Intrinsics -Xmx10616M
+	ModLauncher: 11.0.5+main.901c6ea8
+	ModLauncher launch target: forgeclient
+	ModLauncher services: 
+		sponge-mixin-0.16.4+mixin.0.8.7.jar mixin PLUGINSERVICE 
+		loader-4.0.45.jar slf4jfixer PLUGINSERVICE 
+		loader-4.0.45.jar runtime_enum_extender PLUGINSERVICE 
+		at-modlauncher-10.0.1.jar accesstransformer PLUGINSERVICE 
+		loader-4.0.45.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-11.0.5.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-11.0.5.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		javafml@4.0
+		lowcodefml@4.0
+		minecraft@4.0
+	Mod List: 
+		client-1.21.1-20240808.144430-srg.jar             |Minecraft                     |minecraft                     |1.21.1              |Manifest: a1:d4:5e:04:4f:d3:d6:e0:7b:37:97:cf:77:b0:de:ad:4a:47:ce:8c:96:49:5f:0a:cf:8c:ae:b2:6d:4b:8a:3f
+		neoforge-21.1.268-universal.jar                   |NeoForge                      |neoforge                      |21.1.268            |Manifest: NOSIGNATURE
